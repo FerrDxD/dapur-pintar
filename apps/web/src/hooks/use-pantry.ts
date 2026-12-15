@@ -25,7 +25,7 @@ export function usePantry() {
     queryKey: PANTRY_LIST_KEY,
     queryFn: async () => {
       const res = await api.api.pantry.$get({
-        query: { limit: 100, offset: 0 },
+        query: { limit: "100", offset: "0" },
       });
       if (!res.ok) {
         throw new Error("Gagal memuat stok dapur");

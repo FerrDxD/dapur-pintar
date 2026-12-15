@@ -4,6 +4,7 @@ import { eq } from "drizzle-orm";
 import { getAuth, type AuthSession } from "../lib/auth";
 import { getDb } from "../db";
 import { householdMembers } from "../db/schema";
+import { getCachedHousehold, setCachedHousehold } from "../services/household-cache";
 
 export type AuthVariables = {
   session: AuthSession | null;
@@ -30,17 +31,27 @@ export const requireAuth = createMiddleware<{
   if (!session) {
     throw new HTTPException(401, { message: "Unauthorized" });
   }
+  const userId = session.user.id;
+  const cached = getCachedHousehold(userId);
+  if (cached !== null) {
+    c.set("userId", userId);
+    c.set("householdId", cached);
+    await next();
+    return;
+  }
+
   const [member] = await getDb()
     .select({ householdId: householdMembers.householdId })
     .from(householdMembers)
-    .where(eq(householdMembers.userId, session.user.id))
+    .where(eq(householdMembers.userId, userId))
     .limit(1);
   if (!member) {
     throw new HTTPException(403, {
       message: "User belum tergabung dalam household",
     });
   }
-  c.set("userId", session.user.id);
+  setCachedHousehold(userId, member.householdId);
+  c.set("userId", userId);
   c.set("householdId", member.householdId);
   await next();
 });

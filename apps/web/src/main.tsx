@@ -12,7 +12,9 @@ startRum();
 
 const queryClient = new QueryClient({
   defaultOptions: {
-    queries: { retry: 1, staleTime: 30_000 },
+    // Cache for 60s: switching tabs re-renders instantly from cache while a
+    // background refetch keeps the data fresh.
+    queries: { retry: 1, staleTime: 60_000, refetchOnWindowFocus: true },
   },
 });
 

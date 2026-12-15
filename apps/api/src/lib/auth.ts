@@ -20,6 +20,14 @@ function createAuth() {
     emailAndPassword: {
       enabled: true,
     },
+    // Signed cookie cache: every request would otherwise pay a session table
+    // lookup. With this, getSession is validated from the cookie itself.
+    session: {
+      cookieCache: {
+        enabled: true,
+        maxAge: 5 * 60,
+      },
+    },
     advanced: {
       database: {
         generateId: (options) => {
