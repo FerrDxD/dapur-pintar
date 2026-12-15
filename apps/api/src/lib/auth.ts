@@ -10,6 +10,8 @@ function generateInviteCode(): string {
 
 function createAuth() {
   return betterAuth({
+    baseURL: process.env.BETTER_AUTH_URL ?? "http://localhost:3000",
+    trustedOrigins: [process.env.WEB_ORIGIN ?? "http://localhost:5173"],
     database: drizzleAdapter(getDb(), {
       provider: "pg",
       schema,

@@ -48,6 +48,23 @@ export const CookRecipeSchema = z.object({
   allowPartial: z.boolean().default(false),
 });
 
+/** 409 response body when the pantry cannot cover the recipe. */
+export const CookShortageSchema = z.object({
+  error: z.literal("INSUFFICIENT_STOCK"),
+  message: z.string(),
+  missing: z.array(
+    z.object({
+      ingredientId: z.uuid(),
+      name: z.string(),
+      requiredQty: decimal,
+      unit: z.enum(UNITS),
+      isOptional: z.boolean(),
+    }),
+  ),
+});
+
+export type CookShortage = z.infer<typeof CookShortageSchema>;
+
 export type RecipeIngredient = z.infer<typeof RecipeIngredientSchema>;
 export type Recipe = z.infer<typeof RecipeSchema>;
 export type RecipeMatch = z.infer<typeof RecipeMatchSchema>;

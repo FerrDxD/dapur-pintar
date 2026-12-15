@@ -7,31 +7,29 @@ import { pantryRoutes } from "./routes/pantry.route";
 import { recipeRoutes } from "./routes/recipe.route";
 import { shoppingRoutes } from "./routes/shopping.route";
 
-export const app = new Hono();
-
-app.use(
-  "*",
-  cors({
-    origin: process.env.WEB_ORIGIN ?? "http://localhost:5173",
-    credentials: true,
-  }),
-);
+// Chained so `typeof app` carries every route into AppType (Hono RPC).
+export const app = new Hono()
+  .use(
+    "*",
+    cors({
+      origin: process.env.WEB_ORIGIN ?? "http://localhost:5173",
+      credentials: true,
+    }),
+  )
+  .get("/health", (c) =>
+    c.json({
+      status: "ok",
+      service: "dapur-pintar-api",
+      timestamp: new Date().toISOString(),
+    }),
+  )
+  .on(["POST", "GET"], "/api/auth/*", (c) => getAuth().handler(c.req.raw))
+  .route("/api", authRoutes)
+  .route("/api/pantry", pantryRoutes)
+  .route("/api/recipes", recipeRoutes)
+  .route("/api/shopping", shoppingRoutes);
 
 app.onError(errorHandler);
-
-app.get("/health", (c) =>
-  c.json({
-    status: "ok",
-    service: "dapur-pintar-api",
-    timestamp: new Date().toISOString(),
-  }),
-);
-
-app.on(["POST", "GET"], "/api/auth/*", (c) => getAuth().handler(c.req.raw));
-app.route("/api", authRoutes);
-app.route("/api/pantry", pantryRoutes);
-app.route("/api/recipes", recipeRoutes);
-app.route("/api/shopping", shoppingRoutes);
 
 export type AppType = typeof app;
 
