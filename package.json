@@ -13,5 +13,9 @@
     "db:generate": "bun run --filter '@dapur-pintar/api' db:generate",
     "db:migrate": "bun run --filter '@dapur-pintar/api' db:migrate",
     "db:seed": "bun run --filter '@dapur-pintar/api' db:seed"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.22",
+    "@neon/env": "^2.1.25"
   }
 }

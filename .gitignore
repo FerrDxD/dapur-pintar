@@ -19,3 +19,7 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# neon local state
+.neon/
+.neon
