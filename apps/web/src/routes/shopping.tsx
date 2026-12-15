@@ -1,5 +1,6 @@
-import { useState, type FormEvent } from "react";
+import { useCallback, useMemo, useRef, useState, type FormEvent } from "react";
 import { Plus, RefreshCw, ShoppingCart, Trash2 } from "lucide-react";
+import { useVirtualizer } from "@tanstack/react-virtual";
 import { UNITS, type ShoppingSource, type Unit } from "@dapur-pintar/shared";
 import { Button } from "../components/ui/Button";
 import {
@@ -47,6 +48,21 @@ export function ShoppingPage() {
   };
 
   const pendingCount = items.filter((item) => !item.isChecked).length;
+
+  // Virtualized list: only the rows inside the scroll viewport are rendered,
+  // so a 500-item shopping list costs the same as a 10-item one.
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const virtualizer = useVirtualizer({
+    count: items.length,
+    getScrollElement: () => scrollRef.current,
+    estimateSize: () => 64,
+    overscan: 4,
+  });
+
+  const toggleItem = useCallback(
+    (id: string, isChecked: boolean) => toggle.mutate({ id, isChecked }),
+    [toggle],
+  );
 
   return (
     <section aria-label="Daftar Belanja">
@@ -124,50 +140,73 @@ export function ShoppingPage() {
           </p>
         </div>
       ) : (
-        <ul className="space-y-2">
-          {items.map((item) => (
-            <li
-              key={item.id}
-              className={cn(
-                "flex items-center gap-2 rounded-xl border bg-white px-2 py-1.5 transition",
-                item.isChecked ? "border-slate-100 opacity-60" : "border-slate-200",
-              )}
-            >
-              <label className="flex size-10 shrink-0 cursor-pointer items-center justify-center">
-                <input
-                  type="checkbox"
-                  checked={item.isChecked}
-                  onChange={(event) =>
-                    toggle.mutate({ id: item.id, isChecked: event.target.checked })
-                  }
-                  aria-label={`Tandai ${item.itemName} ${item.isChecked ? "belum dibeli" : "sudah dibeli"}`}
-                  className="size-5 accent-emerald-600"
-                />
-              </label>
-              <div className="min-w-0 flex-1">
-                <p
-                  className={cn(
-                    "truncate text-sm font-medium",
-                    item.isChecked ? "text-slate-400 line-through" : "text-slate-800",
-                  )}
+        <div
+          ref={scrollRef}
+          className="max-h-[calc(100dvh-19rem)] overflow-y-auto overscroll-contain"
+          aria-label="Daftar item belanja"
+          role="list"
+        >
+          <ul
+            className="relative w-full"
+            style={{ height: `${virtualizer.getTotalSize()}px` }}
+          >
+            {virtualizer.getVirtualItems().map((virtualRow) => {
+              const item = items[virtualRow.index];
+              if (!item) {
+                return null;
+              }
+              return (
+                <li
+                  key={item.id}
+                  data-index={virtualRow.index}
+                  ref={virtualizer.measureElement}
+                  className="absolute left-0 w-full pb-2"
+                  style={{ transform: `translateY(${virtualRow.start}px)` }}
                 >
-                  {item.itemName}
-                </p>
-                <p className="text-xs text-slate-400">
-                  {formatQuantity(item.quantity)} {item.unit} · {SOURCE_LABELS[item.source]}
-                </p>
-              </div>
-              <button
-                type="button"
-                onClick={() => remove.mutate(item.id)}
-                aria-label={`Hapus ${item.itemName} dari daftar belanja`}
-                className="flex size-10 shrink-0 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-rose-600"
-              >
-                <Trash2 className="size-4" aria-hidden="true" />
-              </button>
-            </li>
-          ))}
-        </ul>
+                  <div
+                    className={cn(
+                      "flex items-center gap-2 rounded-xl border bg-white px-2 py-1.5 transition",
+                      item.isChecked ? "border-slate-100 opacity-60" : "border-slate-200",
+                    )}
+                  >
+                    <label className="flex size-10 shrink-0 cursor-pointer items-center justify-center">
+                      <input
+                        type="checkbox"
+                        checked={item.isChecked}
+                        onChange={(event) =>
+                          toggleItem(item.id, event.target.checked)
+                        }
+                        aria-label={`Tandai ${item.itemName} ${item.isChecked ? "belum dibeli" : "sudah dibeli"}`}
+                        className="size-5 accent-emerald-600"
+                      />
+                    </label>
+                    <div className="min-w-0 flex-1">
+                      <p
+                        className={cn(
+                          "truncate text-sm font-medium",
+                          item.isChecked ? "text-slate-400 line-through" : "text-slate-800",
+                        )}
+                      >
+                        {item.itemName}
+                      </p>
+                      <p className="text-xs text-slate-400">
+                        {formatQuantity(item.quantity)} {item.unit} · {SOURCE_LABELS[item.source]}
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => remove.mutate(item.id)}
+                      aria-label={`Hapus ${item.itemName} dari daftar belanja`}
+                      className="flex size-10 shrink-0 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-rose-600"
+                    >
+                      <Trash2 className="size-4" aria-hidden="true" />
+                    </button>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
       )}
     </section>
   );

@@ -4,9 +4,11 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { RouterProvider } from "@tanstack/react-router";
 import { registerSW } from "virtual:pwa-register";
 import { router } from "./router";
+import { startRum } from "./lib/rum";
 import "./styles.css";
 
 registerSW({ immediate: true });
+startRum();
 
 const queryClient = new QueryClient({
   defaultOptions: {

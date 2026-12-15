@@ -20,7 +20,14 @@ export function getDb(): Db {
   if (!connectionString) {
     throw new Error("DATABASE_URL is not set");
   }
-  client = postgres(connectionString);
+  // Connection pooling: connections are reused across requests instead of
+  // being opened per call. Neon's pooled endpoint already fronts PgBouncer,
+  // so this pool stays small.
+  client = postgres(connectionString, {
+    max: Number(process.env.DB_POOL_MAX ?? 10),
+    idle_timeout: 20,
+    connect_timeout: 10,
+  });
   db = drizzle(client, { schema });
   return db;
 }

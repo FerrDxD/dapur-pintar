@@ -205,6 +205,10 @@ export async function seed(): Promise<void> {
 if (import.meta.main) {
   try {
     await seed();
+    // The recipe catalog cache is keyed on the seeded data; drop it so the
+    // next request reads fresh rows.
+    const { clearCatalogCache } = await import("../services/recipe-catalog.cache");
+    clearCatalogCache();
   } finally {
     await closeDb();
   }

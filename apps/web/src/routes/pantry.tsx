@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useCallback, useDeferredValue, memo, useMemo, useState } from "react";
 import { PackageOpen, Plus, Search } from "lucide-react";
 import {
   PANTRY_CATEGORIES,
@@ -19,33 +19,25 @@ import { toast } from "../lib/toast";
 
 type CategoryFilter = "ALL" | PantryCategory;
 
-export function PantryPage() {
-  const { data: items = [], isPending, isError, refetch } = usePantry();
-  const adjust = useAdjustPantry();
-  const remove = useDeletePantry();
-  const create = useCreatePantry();
+type GridItemProps = {
+  item: PantryItem;
+  adjust: ReturnType<typeof useAdjustPantry>;
+  remove: ReturnType<typeof useDeletePantry>;
+  create: ReturnType<typeof useCreatePantry>;
+  onEdit: (item: PantryItem) => void;
+};
 
-  const [search, setSearch] = useState("");
-  const [category, setCategory] = useState<CategoryFilter>("ALL");
-  const [modalOpen, setModalOpen] = useState(false);
-  const [editing, setEditing] = useState<PantryItem | null>(null);
-
-  const filtered = useMemo(() => {
-    const query = search.trim().toLowerCase();
-    return items.filter((item) => {
-      const matchesSearch =
-        query === "" || item.name.toLowerCase().includes(query);
-      const matchesCategory = category === "ALL" || item.category === category;
-      return matchesSearch && matchesCategory;
-    });
-  }, [items, search, category]);
-
-  const openCreate = () => {
-    setEditing(null);
-    setModalOpen(true);
-  };
-
-  const handleDelete = (item: PantryItem) => {
+/**
+ * Per-item container: keeps the card's callbacks referentially stable so the
+ * memoized PantryItemCard only re-renders when its own data changes.
+ */
+const GridItem = memo(function GridItem({ item, adjust, remove, create, onEdit }: GridItemProps) {
+  const handleAdjust = useCallback(
+    (delta: number) => adjust.mutate({ id: item.id, delta }),
+    [adjust, item.id],
+  );
+  const handleOpenEdit = useCallback(() => onEdit(item), [onEdit, item]);
+  const handleDelete = useCallback(() => {
     remove.mutate(item.id, {
       onSuccess: () => {
         toast(`"${item.name}" dihapus`, {
@@ -63,7 +55,51 @@ export function PantryPage() {
         });
       },
     });
-  };
+  }, [remove, create, item]);
+
+  return (
+    <PantryItemCard
+      item={item}
+      onAdjust={handleAdjust}
+      onEdit={handleOpenEdit}
+      onDelete={handleDelete}
+    />
+  );
+});
+
+export function PantryPage() {
+  const { data: items = [], isPending, isError, refetch } = usePantry();
+  const adjust = useAdjustPantry();
+  const remove = useDeletePantry();
+  const create = useCreatePantry();
+
+  const [search, setSearch] = useState("");
+  const [category, setCategory] = useState<CategoryFilter>("ALL");
+  const [modalOpen, setModalOpen] = useState(false);
+  const [editing, setEditing] = useState<PantryItem | null>(null);
+
+  // The text input updates instantly; the (potentially heavier) filtering runs
+  // on the deferred value so typing never blocks rendering.
+  const deferredSearch = useDeferredValue(search);
+
+  const filtered = useMemo(() => {
+    const query = deferredSearch.trim().toLowerCase();
+    return items.filter((item) => {
+      const matchesSearch = query === "" || item.name.toLowerCase().includes(query);
+      const matchesCategory = category === "ALL" || item.category === category;
+      return matchesSearch && matchesCategory;
+    });
+  }, [items, deferredSearch, category]);
+
+  const openCreate = useCallback(() => {
+    setEditing(null);
+    setModalOpen(true);
+  }, []);
+
+  const handleEdit = useCallback((item: PantryItem) => {
+    setEditing(item);
+    setModalOpen(true);
+  }, []);
 
   return (
     <section aria-label="Stok Dapur">
@@ -109,7 +145,11 @@ export function PantryPage() {
       ) : isError ? (
         <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center text-sm text-rose-700">
           Gagal memuat stok dapur.{" "}
-          <button type="button" onClick={() => void refetch()} className="font-semibold underline">
+          <button
+            type="button"
+            onClick={() => void refetch()}
+            className="font-semibold underline"
+          >
             Coba lagi
           </button>
         </div>
@@ -145,15 +185,13 @@ export function PantryPage() {
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filtered.map((item) => (
-            <PantryItemCard
+            <GridItem
               key={item.id}
               item={item}
-              onAdjust={(delta) => adjust.mutate({ id: item.id, delta })}
-              onEdit={() => {
-                setEditing(item);
-                setModalOpen(true);
-              }}
-              onDelete={() => handleDelete(item)}
+              adjust={adjust}
+              remove={remove}
+              create={create}
+              onEdit={handleEdit}
             />
           ))}
         </div>

@@ -1,30 +1,30 @@
 import { createRootRoute, createRoute, createRouter } from "@tanstack/react-router";
+import { lazyRouteComponent } from "@tanstack/react-router";
 import { RootLayout } from "./routes/root";
-import { PantryPage } from "./routes/pantry";
-import { RecipesPage } from "./routes/recipes";
-import { ShoppingPage } from "./routes/shopping";
 
 const rootRoute = createRootRoute({ component: RootLayout });
 
-const pantryRoute = createRoute({
+// Route-level code splitting: each page becomes its own chunk, so the browser
+// only downloads the JS of the page the user actually opens.
+const pantry = createRoute({
   getParentRoute: () => rootRoute,
   path: "/",
-  component: PantryPage,
+  component: lazyRouteComponent(() => import("./routes/pantry"), "PantryPage"),
 });
 
-const recipesRoute = createRoute({
+const recipes = createRoute({
   getParentRoute: () => rootRoute,
   path: "/resep",
-  component: RecipesPage,
+  component: lazyRouteComponent(() => import("./routes/recipes"), "RecipesPage"),
 });
 
-const shoppingRoute = createRoute({
+const shopping = createRoute({
   getParentRoute: () => rootRoute,
   path: "/belanja",
-  component: ShoppingPage,
+  component: lazyRouteComponent(() => import("./routes/shopping"), "ShoppingPage"),
 });
 
-const routeTree = rootRoute.addChildren([pantryRoute, recipesRoute, shoppingRoute]);
+const routeTree = rootRoute.addChildren([pantry, recipes, shopping]);
 
 export const router = createRouter({ routeTree, defaultPreload: "intent" });
 

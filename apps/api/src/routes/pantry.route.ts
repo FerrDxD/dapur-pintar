@@ -1,13 +1,16 @@
 import { Hono } from "hono";
 import { zValidator } from "@hono/zod-validator";
 import { HTTPException } from "hono/http-exception";
-import { and, eq, sql } from "drizzle-orm";
+import { and, count, eq, sql } from "drizzle-orm";
 import { z } from "zod";
 import {
   PantryItemAdjustSchema,
   PantryItemInputSchema,
   PantryItemUpdateSchema,
+  PaginationQuerySchema,
   getUnitGroup,
+  paginate,
+  type Paginated,
   type PantryItem,
   type PantryCategory,
   type Unit,
@@ -81,13 +84,31 @@ async function resolveIngredientId(
 export const pantryRoutes = new Hono<{ Variables: AuthVariables }>()
   .use("*", sessionMiddleware, requireAuth)
 
-  .get("/", async (c) => {
-    const rows = await getDb()
-      .select()
-      .from(pantryItems)
-      .where(eq(pantryItems.householdId, c.get("householdId")))
-      .orderBy(pantryItems.customName);
-    return c.json(rows.map(toResponse));
+  .get("/", zValidator("query", PaginationQuerySchema), async (c) => {
+    const householdId = c.get("householdId");
+    const { limit, offset } = c.req.valid("query");
+
+    const [rows, total] = await Promise.all([
+      getDb()
+        .select()
+        .from(pantryItems)
+        .where(eq(pantryItems.householdId, householdId))
+        .orderBy(pantryItems.customName)
+        .limit(limit)
+        .offset(offset),
+      getDb()
+        .select({ value: count() })
+        .from(pantryItems)
+        .where(eq(pantryItems.householdId, householdId))
+        .then((result) => Number(result[0]?.value ?? 0)),
+    ]);
+
+    const body: Paginated<PantryItem> = paginate(
+      rows.map(toResponse),
+      total,
+      { limit, offset },
+    );
+    return c.json(body);
   })
 
   .post("/", zValidator("json", PantryItemInputSchema), async (c) => {

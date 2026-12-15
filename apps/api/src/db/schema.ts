@@ -124,7 +124,11 @@ export const householdMembers = pgTable(
       .defaultNow()
       .notNull(),
   },
-  (table) => [uniqueIndex("household_members_user_id_idx").on(table.userId)],
+  (table) => [
+    uniqueIndex("household_members_user_id_idx").on(table.userId),
+    // The auth middleware resolves householdId by userId on every request.
+    index("household_members_user_household_idx").on(table.userId, table.householdId),
+  ],
 );
 
 // ---------------------------------------------------------------------------
@@ -203,7 +207,10 @@ export const recipeIngredients = pgTable(
     unit: text("unit").$type<Unit>().notNull(),
     isOptional: boolean("is_optional").notNull().default(false),
   },
-  (table) => [index("recipe_ingredients_recipe_id_idx").on(table.recipeId)],
+  (table) => [
+    index("recipe_ingredients_recipe_id_idx").on(table.recipeId),
+    index("recipe_ingredients_ingredient_id_idx").on(table.ingredientId),
+  ],
 );
 
 // ---------------------------------------------------------------------------
@@ -252,7 +259,14 @@ export const shoppingItems = pgTable(
       .defaultNow()
       .notNull(),
   },
-  (table) => [index("shopping_items_household_id_idx").on(table.householdId)],
+  (table) => [
+    index("shopping_items_household_id_idx").on(table.householdId),
+    // Serves the "only unchecked items" queries used by low-stock sync.
+    index("shopping_items_household_id_is_checked_idx").on(
+      table.householdId,
+      table.isChecked,
+    ),
+  ],
 );
 
 // ---------------------------------------------------------------------------

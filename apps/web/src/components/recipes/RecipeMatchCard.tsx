@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { CheckCircle2, Clock, Flame, XCircle } from "lucide-react";
 import {
   RECIPE_DIFFICULTY_LABELS,
@@ -20,7 +21,7 @@ function badgeClass(percent: number): string {
   return "bg-slate-100 text-slate-600";
 }
 
-export function RecipeMatchCard({ recipe, onOpen }: RecipeMatchCardProps) {
+export const RecipeMatchCard = memo(function RecipeMatchCard({ recipe, onOpen }: RecipeMatchCardProps) {
   const missingIds = new Set(
     recipe.missingIngredients.map((ingredient) => ingredient.ingredientId),
   );
@@ -98,4 +99,4 @@ export function RecipeMatchCard({ recipe, onOpen }: RecipeMatchCardProps) {
       </button>
     </article>
   );
-}
+});

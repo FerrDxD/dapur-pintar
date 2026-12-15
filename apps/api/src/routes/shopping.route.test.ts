@@ -22,7 +22,8 @@ function jsonAuth(testUser: TestUser): Record<string, string> {
 async function listShopping(): Promise<Array<{ id: string; itemName: string; isChecked: boolean }>> {
   const res = await app.request("/api/shopping", authenticated(user));
   expect(res.status).toBe(200);
-  return res.json();
+  const page = await res.json();
+  return page.items;
 }
 
 beforeAll(async () => {

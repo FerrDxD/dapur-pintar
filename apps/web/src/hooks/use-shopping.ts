@@ -1,19 +1,27 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import type { ShoppingItem, ShoppingItemInput } from "@dapur-pintar/shared";
+import type {
+  Paginated,
+  ShoppingItem,
+  ShoppingItemInput,
+} from "@dapur-pintar/shared";
 import { api } from "../lib/api-client";
 import { toast } from "../lib/toast";
 
 export const SHOPPING_KEY = ["shopping"] as const;
+export const SHOPPING_LIST_KEY = [...SHOPPING_KEY, "list"] as const;
 
 export function useShopping() {
   return useQuery({
-    queryKey: SHOPPING_KEY,
+    queryKey: SHOPPING_LIST_KEY,
     queryFn: async () => {
-      const res = await api.api.shopping.$get();
+      const res = await api.api.shopping.$get({
+        query: { limit: 100, offset: 0 },
+      });
       if (!res.ok) {
         throw new Error("Gagal memuat daftar belanja");
       }
-      return res.json();
+      const page: Paginated<ShoppingItem> = await res.json();
+      return page.items;
     },
   });
 }
@@ -53,15 +61,15 @@ export function useToggleShopping() {
     },
     onMutate: async ({ id, isChecked }) => {
       await queryClient.cancelQueries({ queryKey: SHOPPING_KEY });
-      const previous = queryClient.getQueryData<ShoppingItem[]>(SHOPPING_KEY);
-      queryClient.setQueryData<ShoppingItem[]>(SHOPPING_KEY, (items) =>
+      const previous = queryClient.getQueryData<ShoppingItem[]>(SHOPPING_LIST_KEY);
+      queryClient.setQueryData<ShoppingItem[]>(SHOPPING_LIST_KEY, (items) =>
         items?.map((item) => (item.id === id ? { ...item, isChecked } : item)),
       );
       return { previous };
     },
     onError: (_error, _variables, context) => {
       if (context?.previous) {
-        queryClient.setQueryData(SHOPPING_KEY, context.previous);
+        queryClient.setQueryData(SHOPPING_LIST_KEY, context.previous);
       }
       toast("Gagal memperbarui item belanja");
     },
@@ -125,3 +133,4 @@ export function useClearCompleted() {
     },
   });
 }
+

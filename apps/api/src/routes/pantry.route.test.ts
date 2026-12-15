@@ -62,11 +62,34 @@ describe("pantry CRUD (M3.2)", () => {
   test("daftar bahan terisolasi per household", async () => {
     const listA = await app.request("/api/pantry", authenticated(userA));
     expect(listA.status).toBe(200);
-    expect((await listA.json()).map((item: { id: string }) => item.id)).toContain(itemId);
+    const pageA = await listA.json();
+    expect(pageA.items.map((item: { id: string }) => item.id)).toContain(itemId);
 
     const listB = await app.request("/api/pantry", authenticated(userB));
     expect(listB.status).toBe(200);
-    expect((await listB.json()).map((item: { id: string }) => item.id)).not.toContain(itemId);
+    const pageB = await listB.json();
+    expect(pageB.items.map((item: { id: string }) => item.id)).not.toContain(itemId);
+  });
+
+  test("paginasi membatasi jumlah item yang dikembalikan", async () => {
+    // Seed a second item so the household has more than one row.
+    const extra = await app.request("/api/pantry", {
+      method: "POST",
+      headers: jsonAuth(userA),
+      body: JSON.stringify({ ...NEW_ITEM, name: "Beras" }),
+    });
+    expect(extra.status).toBe(201);
+
+    const res = await app.request("/api/pantry?limit=1&offset=0", authenticated(userA));
+    expect(res.status).toBe(200);
+    const page = await res.json();
+    expect(page.items).toHaveLength(1);
+    expect(page.limit).toBe(1);
+    expect(page.total).toBeGreaterThan(1);
+    expect(page.hasMore).toBe(true);
+
+    const second = await app.request("/api/pantry?limit=1&offset=1", authenticated(userA));
+    expect((await second.json()).items).toHaveLength(1);
   });
 
   test("quick stepper menambah dan memotong stok, minimal 0", async () => {

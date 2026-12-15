@@ -4,11 +4,17 @@ import {
   useQueryClient,
   type QueryClient,
 } from "@tanstack/react-query";
-import type { PantryItem, PantryItemInput } from "@dapur-pintar/shared";
+import type {
+  PantryItem,
+  PantryItemInput,
+  Paginated,
+} from "@dapur-pintar/shared";
 import { api } from "../lib/api-client";
 import { toast } from "../lib/toast";
 
 export const PANTRY_KEY = ["pantry"] as const;
+/** Exact key of the list query (invalidation still matches the prefix). */
+export const PANTRY_LIST_KEY = [...PANTRY_KEY, "list"] as const;
 
 export function invalidatePantry(queryClient: QueryClient): Promise<void> {
   return queryClient.invalidateQueries({ queryKey: PANTRY_KEY });
@@ -16,13 +22,16 @@ export function invalidatePantry(queryClient: QueryClient): Promise<void> {
 
 export function usePantry() {
   return useQuery({
-    queryKey: PANTRY_KEY,
+    queryKey: PANTRY_LIST_KEY,
     queryFn: async () => {
-      const res = await api.api.pantry.$get();
+      const res = await api.api.pantry.$get({
+        query: { limit: 100, offset: 0 },
+      });
       if (!res.ok) {
         throw new Error("Gagal memuat stok dapur");
       }
-      return res.json();
+      const page: Paginated<PantryItem> = await res.json();
+      return page.items;
     },
   });
 }
@@ -41,9 +50,9 @@ export function useAdjustPantry() {
       return res.json();
     },
     onMutate: async ({ id, delta }) => {
-      await queryClient.cancelQueries({ queryKey: PANTRY_KEY });
-      const previous = queryClient.getQueryData<PantryItem[]>(PANTRY_KEY);
-      queryClient.setQueryData<PantryItem[]>(PANTRY_KEY, (items) =>
+      await queryClient.cancelQueries({ queryKey: PANTRY_LIST_KEY });
+      const previous = queryClient.getQueryData<PantryItem[]>(PANTRY_LIST_KEY);
+      queryClient.setQueryData<PantryItem[]>(PANTRY_LIST_KEY, (items) =>
         items?.map((item) =>
           item.id === id
             ? {
@@ -60,7 +69,7 @@ export function useAdjustPantry() {
     },
     onError: (_error, _variables, context) => {
       if (context?.previous) {
-        queryClient.setQueryData(PANTRY_KEY, context.previous);
+        queryClient.setQueryData(PANTRY_LIST_KEY, context.previous);
       }
       toast("Gagal memperbarui stok");
     },

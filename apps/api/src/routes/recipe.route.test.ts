@@ -102,7 +102,7 @@ describe("recipe matcher API (M3.3)", () => {
   test("rekomendasi terurut dan 100% saat bahan lengkap", async () => {
     const res = await app.request("/api/recipes/recommendations", authenticated(user));
     expect(res.status).toBe(200);
-    const list = await res.json();
+    const list = (await res.json()).items;
     const match = list.find((item: { id: string }) => item.id === recipeId);
     expect(match).toBeDefined();
     expect(match.matchPercent).toBe(100);

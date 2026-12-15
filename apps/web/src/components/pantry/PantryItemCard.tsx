@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { Clock, MapPin, Minus, Pencil, Plus, Trash2 } from "lucide-react";
 import type { PantryItem } from "@dapur-pintar/shared";
 import {
@@ -22,7 +23,7 @@ const iconButtonClass =
 const stepperClass =
   "flex size-9 touch-manipulation items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 transition hover:bg-slate-50 active:scale-95 disabled:pointer-events-none disabled:opacity-40";
 
-export function PantryItemCard({
+export const PantryItemCard = memo(function PantryItemCard({
   item,
   onAdjust,
   onEdit,
@@ -136,4 +137,4 @@ export function PantryItemCard({
       </footer>
     </article>
   );
-}
+});

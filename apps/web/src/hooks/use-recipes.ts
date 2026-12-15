@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { CookShortageSchema } from "@dapur-pintar/shared";
+import { CookShortageSchema, type RecipeMatch } from "@dapur-pintar/shared";
 import { api } from "../lib/api-client";
 import { toast } from "../lib/toast";
 import { invalidatePantry } from "./use-pantry";
@@ -10,9 +10,27 @@ export function useRecipes() {
   return useQuery({
     queryKey: RECIPES_KEY,
     queryFn: async () => {
-      const res = await api.api.recipes.recommendations.$get();
+      const res = await api.api.recipes.recommendations.$get({
+        query: { limit: 100, offset: 0 },
+      });
       if (!res.ok) {
         throw new Error("Gagal memuat ide masakan");
+      }
+      const page: { items: RecipeMatch[] } = await res.json();
+      return page.items;
+    },
+  });
+}
+
+/** Steps + ingredient list of one recipe, fetched only when its card is open. */
+export function useRecipeDetail(id: string | null) {
+  return useQuery({
+    queryKey: [...RECIPES_KEY, "detail", id],
+    enabled: id !== null,
+    queryFn: async () => {
+      const res = await api.api.recipes[":id"].$get({ param: { id: id ?? "" } });
+      if (!res.ok) {
+        throw new Error("Gagal memuat detail resep");
       }
       return res.json();
     },

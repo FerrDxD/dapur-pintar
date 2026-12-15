@@ -15,7 +15,10 @@
     "db:seed": "bun run --filter '@dapur-pintar/api' db:seed"
   },
   "dependencies": {
+    "@fontsource/inter": "^5.3.2",
     "@neon/config": "^1.14.22",
-    "@neon/env": "^2.1.25"
+    "@neon/env": "^2.1.25",
+    "@tanstack/react-virtual": "^3.15.0",
+    "web-vitals": "^6.2.3"
   }
 }

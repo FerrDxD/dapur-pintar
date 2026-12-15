@@ -10,6 +10,7 @@ import { usePantry } from "../../hooks/use-pantry";
 import {
   useAddMissingToShopping,
   useCookRecipe,
+  useRecipeDetail,
 } from "../../hooks/use-recipes";
 import { formatQuantity } from "../../lib/utils";
 
@@ -22,6 +23,8 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
   const cook = useCookRecipe();
   const addMissing = useAddMissingToShopping();
   const { data: pantry = [] } = usePantry();
+  // Steps arrive lazily: only when a card is actually opened.
+  const detail = useRecipeDetail(recipe?.id ?? null);
 
   if (!recipe) {
     return null;
@@ -131,16 +134,35 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
 
         <section aria-label="Langkah memasak">
           <h3 className="mb-2 text-sm font-bold text-slate-900">Langkah memasak</h3>
-          <ol className="space-y-2">
-            {recipe.steps.map((step, index) => (
-              <li key={index} className="flex gap-3 text-sm text-slate-600">
-                <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-xs font-bold text-emerald-700">
-                  {index + 1}
-                </span>
-                <span className="leading-relaxed">{step}</span>
-              </li>
-            ))}
-          </ol>
+          {detail.isLoading ? (
+            <div className="space-y-2">
+              {Array.from({ length: 3 }).map((_, index) => (
+                <div key={index} className="h-5 animate-pulse rounded bg-slate-100" />
+              ))}
+            </div>
+          ) : detail.isError ? (
+            <p className="text-sm text-rose-600">
+              Gagal memuat langkah memasak.{" "}
+              <button
+                type="button"
+                onClick={() => void detail.refetch()}
+                className="font-semibold underline"
+              >
+                Coba lagi
+              </button>
+            </p>
+          ) : (
+            <ol className="space-y-2">
+              {(detail.data?.steps ?? []).map((step, index) => (
+                <li key={index} className="flex gap-3 text-sm text-slate-600">
+                  <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-xs font-bold text-emerald-700">
+                    {index + 1}
+                  </span>
+                  <span className="leading-relaxed">{step}</span>
+                </li>
+              ))}
+            </ol>
+          )}
         </section>
       </div>
     </Modal>

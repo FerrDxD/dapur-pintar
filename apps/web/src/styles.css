@@ -1,4 +1,12 @@
+/*
+ * Self-hosted Inter — only the weights the UI actually uses (400/600/700).
+ * Removing the Google Fonts CDN removes a render-blocking third-party
+ * stylesheet plus two preconnect/round-trips from the critical path.
+ */
 @import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;

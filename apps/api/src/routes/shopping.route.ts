@@ -1,12 +1,15 @@
 import { Hono } from "hono";
 import { zValidator } from "@hono/zod-validator";
 import { HTTPException } from "hono/http-exception";
-import { and, eq, sql } from "drizzle-orm";
+import { and, count, eq, sql } from "drizzle-orm";
 import { z } from "zod";
 import {
   ShoppingItemInputSchema,
   ShoppingItemUpdateSchema,
+  PaginationQuerySchema,
   roundQuantity,
+  paginate,
+  type Paginated,
   type ShoppingItem,
 } from "@dapur-pintar/shared";
 import { getDb } from "../db";
@@ -46,13 +49,32 @@ function toResponse(row: ShoppingItemRow): ShoppingItem {
 export const shoppingRoutes = new Hono<{ Variables: AuthVariables }>()
   .use("*", sessionMiddleware, requireAuth)
 
-  .get("/", async (c) => {
-    const rows = await getDb()
-      .select()
-      .from(shoppingItems)
-      .where(eq(shoppingItems.householdId, c.get("householdId")))
-      .orderBy(shoppingItems.isChecked, shoppingItems.createdAt);
-    return c.json(rows.map(toResponse));
+  .get("/", zValidator("query", PaginationQuerySchema), async (c) => {
+    const householdId = c.get("householdId");
+    const { limit, offset } = c.req.valid("query");
+
+    const db = getDb();
+    const [rows, total] = await Promise.all([
+      db
+        .select()
+        .from(shoppingItems)
+        .where(eq(shoppingItems.householdId, householdId))
+        .orderBy(shoppingItems.isChecked, shoppingItems.createdAt)
+        .limit(limit)
+        .offset(offset),
+      db
+        .select({ value: count() })
+        .from(shoppingItems)
+        .where(eq(shoppingItems.householdId, householdId))
+        .then((result) => Number(result[0]?.value ?? 0)),
+    ]);
+
+    const body: Paginated<ShoppingItem> = paginate(
+      rows.map(toResponse),
+      total,
+      { limit, offset },
+    );
+    return c.json(body);
   })
 
   .post("/", zValidator("json", ShoppingItemInputSchema), async (c) => {
