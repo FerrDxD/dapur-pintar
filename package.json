@@ -1,0 +1,17 @@
+{
+  "name": "dapur-pintar-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --parallel --filter '*' dev",
+    "build": "bun run --filter '*' build",
+    "typecheck": "bun run --filter '*' typecheck",
+    "test": "bun test",
+    "db:generate": "bun run --filter '@dapur-pintar/api' db:generate",
+    "db:migrate": "bun run --filter '@dapur-pintar/api' db:migrate",
+    "db:seed": "bun run --filter '@dapur-pintar/api' db:seed"
+  }
+}
