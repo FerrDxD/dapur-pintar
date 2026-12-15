@@ -3,8 +3,11 @@ import { cors } from "hono/cors";
 import { errorHandler } from "./middlewares/error";
 import { getAuth } from "./lib/auth";
 import { authRoutes } from "./routes/auth.route";
+import { pantryRoutes } from "./routes/pantry.route";
+import { recipeRoutes } from "./routes/recipe.route";
+import { shoppingRoutes } from "./routes/shopping.route";
 
-const app = new Hono();
+export const app = new Hono();
 
 app.use(
   "*",
@@ -26,6 +29,9 @@ app.get("/health", (c) =>
 
 app.on(["POST", "GET"], "/api/auth/*", (c) => getAuth().handler(c.req.raw));
 app.route("/api", authRoutes);
+app.route("/api/pantry", pantryRoutes);
+app.route("/api/recipes", recipeRoutes);
+app.route("/api/shopping", shoppingRoutes);
 
 export type AppType = typeof app;
 
