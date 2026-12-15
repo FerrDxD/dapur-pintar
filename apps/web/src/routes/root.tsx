@@ -157,7 +157,7 @@ function AppShell({ session }: { session: SessionData }) {
                 className={cn(
                   "flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2 text-sm font-semibold transition-colors",
                   active
-                    ? "bg-emerald-600 text-white shadow-sm"
+                    ? "bg-emerald-700 text-white shadow-sm"
                     : "text-slate-500 hover:bg-slate-50 hover:text-slate-700",
                 )}
               >
@@ -167,7 +167,7 @@ function AppShell({ session }: { session: SessionData }) {
                   <span
                     className={cn(
                       "rounded-full px-1.5 py-0.5 text-[10px] font-bold tabular-nums",
-                      active ? "bg-white/20 text-white" : "bg-slate-100 text-slate-600",
+                      active ? "bg-white text-emerald-700" : "bg-slate-100 text-slate-600",
                     )}
                   >
                     {tab.badge}

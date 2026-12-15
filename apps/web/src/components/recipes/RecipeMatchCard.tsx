@@ -90,7 +90,7 @@ export function RecipeMatchCard({ recipe, onOpen }: RecipeMatchCardProps) {
         className={cn(
           "mt-auto w-full rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors",
           recipe.matchPercent === 100
-            ? "bg-emerald-600 text-white hover:bg-emerald-700"
+            ? "bg-emerald-700 text-white hover:bg-emerald-800"
             : "border border-slate-200 text-slate-700 hover:bg-slate-50",
         )}
       >
