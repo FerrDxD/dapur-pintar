@@ -10,6 +10,14 @@ Dijalankan dengan profil **`quick`** (partial pass): 1 hunter wave, 1 final cove
 **Ringkasan:** 1 temuan confirmed (prioritas tertinggi), 1 lead yang perlu validasi,
 1 kandidat ditolak, 5 unit covered, 2 unit deferred. Tidak ada temuan critical.
 
+## Status perbaikan
+
+| Temuan | Status | Commit |
+| :--- | :--- | :--- |
+| Revoke session bypass via cookie cache | **Ditutup** — `getSession` kini memakai `disableCookieCache` + `disableRefresh`; test replay pasca-logout ditambahkan | `ab9e847` |
+| Log injection `/api/vitals` | **Ditutup** — `path` divalidasi regex (tolak newline/ANSI) dan logging diubah ke JSON terstruktur; 3 test ditambahkan | see commit below |
+| `delta` stepper tanpa batas atas | **Ditutup** — dibatasi ±99.999.999,99 | see commit below |
+
 ---
 
 ## 1. URGENT — Temuan terkonfirmasi

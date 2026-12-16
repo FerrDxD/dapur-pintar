@@ -39,6 +39,8 @@ export const PantryItemUpdateSchema = PantryItemInputSchema.partial();
 export const PantryItemAdjustSchema = z.object({
   delta: z
     .number()
+    .min(-99_999_999.99)
+    .max(99_999_999.99)
     .refine((value) => value !== 0, { message: "Delta tidak boleh 0" }),
 });
 

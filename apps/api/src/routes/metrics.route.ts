@@ -7,7 +7,12 @@ const MetricSchema = z.object({
   name: z.enum(["LCP", "INP", "CLS", "TTFB", "FCP"]),
   value: z.number().nonnegative(),
   rating: z.enum(["good", "needs-improvement", "poor"]),
-  path: z.string().max(200),
+  // Unauthenticated input reaches the server log: reject control characters,
+  // quotes and newlines so a caller cannot forge additional log lines (CWE-117).
+  path: z
+    .string()
+    .max(200)
+    .regex(/^\/[A-Za-z0-9\/_.-]*$/, "Path tidak valid"),
 });
 
 const MetricsBatchSchema = z.object({
@@ -29,8 +34,17 @@ export const metricsRoutes = new Hono<{ Variables: AuthVariables }>()
             : metric.rating === "needs-improvement"
               ? "WARN"
               : "POOR";
+        // Structured JSON: even an unexpected value cannot terminate a line.
         console.log(
-          `[rum] ${label} ${metric.name}=${Math.round(metric.value)}ms (${metric.rating}) path=${metric.path} user=${userId}`,
+          JSON.stringify({
+            tag: "rum",
+            level: label,
+            metric: metric.name,
+            valueMs: Math.round(metric.value),
+            rating: metric.rating,
+            path: metric.path,
+            user: userId,
+          }),
         );
       }
       return c.json({ received: metrics.length });
