@@ -12,12 +12,21 @@ export type AuthVariables = {
   householdId: string;
 };
 
-/** Resolves the Better-Auth session (if any) into the Hono context. */
+/**
+ * Resolves the Better-Auth session (if any) into the Hono context.
+ *
+ * Authoritative read: `session.cookieCache` would otherwise let a signed
+ * cookie-cache payload satisfy `getSession` without consulting the sessions
+ * table, so a session revoked by sign-out stays usable for its 300s cache
+ * window. Forcing `disableCookieCache` makes revocation take effect on the
+ * request path; `disableRefresh` stops a cached cookie from being re-signed.
+ */
 export const sessionMiddleware = createMiddleware<{
   Variables: AuthVariables;
 }>(async (c, next) => {
   const session = await getAuth().api.getSession({
     headers: c.req.raw.headers,
+    query: { disableCookieCache: true, disableRefresh: true },
   });
   c.set("session", session);
   await next();
