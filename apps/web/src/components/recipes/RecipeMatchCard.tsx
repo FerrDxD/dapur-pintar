@@ -13,7 +13,7 @@ type RecipeMatchCardProps = {
 
 function stampClass(percent: number): string {
   if (percent === 100) {
-    return "text-accent";
+    return "text-accent [--stamp-wash:var(--color-accent-soft)]";
   }
   if (percent >= 60) {
     return "text-stamp-low";

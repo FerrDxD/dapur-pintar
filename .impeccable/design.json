@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16",
+  "title": "Design System: DapurPintar — Label & Tag",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Kraft Paper",
+        "canonical": "#f4efe3",
+        "tonalRamp": [
+          "oklch(40% 0.035 92)",
+          "oklch(50% 0.035 92)",
+          "oklch(60% 0.032 92)",
+          "oklch(70% 0.03 92)",
+          "oklch(79% 0.028 92)",
+          "oklch(87% 0.026 92)",
+          "oklch(94% 0.022 92)",
+          "oklch(97.5% 0.014 92)"
+        ]
+      },
+      "paper-raised": {
+        "role": "neutral",
+        "displayName": "Raised Paper",
+        "canonical": "#fbf8f0",
+        "tonalRamp": [
+          "oklch(43% 0.025 90)",
+          "oklch(53% 0.025 90)",
+          "oklch(63% 0.022 90)",
+          "oklch(73% 0.02 90)",
+          "oklch(82% 0.018 90)",
+          "oklch(90% 0.016 90)",
+          "oklch(96% 0.014 90)",
+          "oklch(98.5% 0.01 90)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Tag Card Stock",
+        "canonical": "#fffefa",
+        "tonalRamp": [
+          "oklch(42% 0.02 95)",
+          "oklch(52% 0.02 95)",
+          "oklch(62% 0.018 95)",
+          "oklch(72% 0.016 95)",
+          "oklch(81% 0.014 95)",
+          "oklch(89% 0.012 95)",
+          "oklch(95% 0.01 95)",
+          "oklch(99% 0.006 95)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink Black",
+        "canonical": "#211d17",
+        "tonalRamp": [
+          "oklch(18% 0.01 75)",
+          "oklch(26% 0.01 75)",
+          "oklch(35% 0.012 75)",
+          "oklch(45% 0.012 75)",
+          "oklch(55% 0.012 75)",
+          "oklch(66% 0.012 75)",
+          "oklch(80% 0.014 75)",
+          "oklch(93% 0.016 75)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2 — Secondary",
+        "canonical": "#5c544a",
+        "tonalRamp": [
+          "oklch(22% 0.02 70)",
+          "oklch(31% 0.025 70)",
+          "oklch(39% 0.028 70)",
+          "oklch(47% 0.028 70)",
+          "oklch(57% 0.026 70)",
+          "oklch(68% 0.024 70)",
+          "oklch(81% 0.02 70)",
+          "oklch(93% 0.018 70)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3 — Muted",
+        "canonical": "#736956",
+        "tonalRamp": [
+          "oklch(25% 0.025 72)",
+          "oklch(34% 0.028 72)",
+          "oklch(42% 0.03 72)",
+          "oklch(50% 0.03 72)",
+          "oklch(60% 0.028 72)",
+          "oklch(71% 0.024 72)",
+          "oklch(83% 0.02 72)",
+          "oklch(94% 0.018 72)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "#e2d8c3",
+        "tonalRamp": [
+          "oklch(45% 0.04 92)",
+          "oklch(55% 0.04 92)",
+          "oklch(65% 0.035 92)",
+          "oklch(74% 0.032 92)",
+          "oklch(82% 0.03 92)",
+          "oklch(88% 0.028 92)",
+          "oklch(93% 0.024 92)",
+          "oklch(97% 0.02 92)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "#c8b998",
+        "tonalRamp": [
+          "oklch(42% 0.05 92)",
+          "oklch(52% 0.05 92)",
+          "oklch(61% 0.045 92)",
+          "oklch(70% 0.04 92)",
+          "oklch(78% 0.038 92)",
+          "oklch(85% 0.034 92)",
+          "oklch(91% 0.03 92)",
+          "oklch(96.5% 0.024 92)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Brand Emerald",
+        "canonical": "#047857",
+        "tonalRamp": [
+          "oklch(28% 0.08 162)",
+          "oklch(37% 0.1 162)",
+          "oklch(45% 0.11 162)",
+          "oklch(52% 0.12 162)",
+          "oklch(60% 0.11 162)",
+          "oklch(72% 0.08 162)",
+          "oklch(85% 0.05 162)",
+          "oklch(94% 0.03 162)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Brand Emerald Deep",
+        "canonical": "#065f46",
+        "tonalRamp": [
+          "oklch(24% 0.07 162)",
+          "oklch(32% 0.09 162)",
+          "oklch(39% 0.1 162)",
+          "oklch(46% 0.11 162)",
+          "oklch(53% 0.1 162)",
+          "oklch(64% 0.08 162)",
+          "oklch(79% 0.05 162)",
+          "oklch(92% 0.03 162)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Emerald Wash",
+        "canonical": "#e6f1ea",
+        "tonalRamp": [
+          "oklch(45% 0.05 160)",
+          "oklch(55% 0.05 160)",
+          "oklch(65% 0.045 160)",
+          "oklch(75% 0.035 160)",
+          "oklch(83% 0.025 160)",
+          "oklch(89% 0.02 160)",
+          "oklch(94% 0.015 160)",
+          "oklch(97.5% 0.01 160)"
+        ]
+      },
+      "stamp-low": {
+        "role": "secondary",
+        "displayName": "Low-Stock Amber Ink",
+        "canonical": "#b45309",
+        "tonalRamp": [
+          "oklch(30% 0.08 60)",
+          "oklch(40% 0.1 62)",
+          "oklch(48% 0.11 64)",
+          "oklch(56% 0.12 66)",
+          "oklch(65% 0.12 70)",
+          "oklch(76% 0.1 74)",
+          "oklch(87% 0.07 78)",
+          "oklch(95% 0.04 82)"
+        ]
+      },
+      "stamp-low-soft": {
+        "role": "secondary",
+        "displayName": "Low-Stock Wash",
+        "canonical": "#fbeedb",
+        "tonalRamp": [
+          "oklch(46% 0.06 65)",
+          "oklch(56% 0.06 68)",
+          "oklch(66% 0.06 70)",
+          "oklch(75% 0.055 72)",
+          "oklch(83% 0.05 74)",
+          "oklch(89% 0.04 76)",
+          "oklch(94% 0.035 78)",
+          "oklch(97.5% 0.025 80)"
+        ]
+      },
+      "stamp-exp": {
+        "role": "secondary",
+        "displayName": "Expiry Rose Ink",
+        "canonical": "#be123c",
+        "tonalRamp": [
+          "oklch(30% 0.1 18)",
+          "oklch(40% 0.12 20)",
+          "oklch(48% 0.14 22)",
+          "oklch(55% 0.15 24)",
+          "oklch(64% 0.14 26)",
+          "oklch(75% 0.11 28)",
+          "oklch(86% 0.07 30)",
+          "oklch(95% 0.04 32)"
+        ]
+      },
+      "stamp-exp-soft": {
+        "role": "secondary",
+        "displayName": "Expiry Wash",
+        "canonical": "#fbe3e8",
+        "tonalRamp": [
+          "oklch(48% 0.08 12)",
+          "oklch(58% 0.08 14)",
+          "oklch(67% 0.07 16)",
+          "oklch(76% 0.06 18)",
+          "oklch(84% 0.05 20)",
+          "oklch(90% 0.04 22)",
+          "oklch(95% 0.03 24)",
+          "oklch(97.5% 0.02 26)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The wordmark on the auth gate (30px/700, tight tracking). The largest type in the app."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Modal titles and card names: 18px and 16px at weight 700 with tight tracking."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text at 14px/400: rows, steps, hints, errors."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field and section labels: 12px/600 uppercase at 0.08em."
+      },
+      "figure": {
+        "displayName": "Figure (Mono)",
+        "purpose": "Every quantity, percentage, count, and date, set in the mono stack with tabular figures. Ledger figures run 24px/700."
+      }
+    },
+    "shadows": [
+      {
+        "name": "paper-lift-rest",
+        "value": "1px 1px 0 rgba(33,29,23,0.04), 3px 5px 12px -6px rgba(33,29,23,0.18)",
+        "purpose": "Every tag card at rest — an offset hairline plus one soft blurred layer, never a zero-offset halo."
+      },
+      {
+        "name": "paper-lift-hover",
+        "value": "transform: translateY(-2px); box-shadow: 1px 1px 0 rgba(33,29,23,0.05), 5px 10px 18px -8px rgba(33,29,23,0.28)",
+        "purpose": "Tags, buttons, and rows under the pointer (120ms ease-out); border also moves to rule-strong."
+      },
+      {
+        "name": "press-settle",
+        "value": "transform: translateY(1px)",
+        "purpose": "Active/press state — the card or button settles onto the sheet."
+      },
+      {
+        "name": "slip",
+        "value": "2px 2px 0 rgba(33,29,23,0.05), 10px 18px 36px -14px rgba(33,29,23,0.35)",
+        "purpose": "The modal slip and auth card — one step above the tag."
+      },
+      {
+        "name": "accent-mark",
+        "value": "2px 2px 0 rgba(33,29,23,0.08), 6px 10px 20px -8px rgba(4,120,87,0.45)",
+        "purpose": "The emerald icon mark on the auth gate."
+      },
+      {
+        "name": "backdrop",
+        "value": "background: rgba(33,29,23,0.4); backdrop-filter: blur(2px)",
+        "purpose": "The modal veil over the paper ground."
+      }
+    ],
+    "motion": [
+      {
+        "name": "stamp-in",
+        "value": "animation: stamp-in 90ms ease-out (scale(0.94) to 1, opacity 0.55 to 1)",
+        "purpose": "The status stamp re-inks for a beat whenever a card's state changes. One authored moment, used only where state changes."
+      },
+      {
+        "name": "toast-in",
+        "value": "animation: toast-in 160ms ease-out (translateY(14px) to 0)",
+        "purpose": "A stamped note slides onto the sheet from below."
+      },
+      {
+        "name": "lift",
+        "value": "transition: transform 120ms ease-out, box-shadow 120ms ease-out, border-color 120ms ease-out",
+        "purpose": "Default easing for state transitions on cards, buttons, and rows."
+      },
+      {
+        "name": "reduced-motion-rest",
+        "value": "@media (prefers-reduced-motion: reduce) — stamp-press animation: none; lift/press transitions: none; hover transform: none",
+        "purpose": "The stamp press, card lifts, and button presses rest completely for reduced-motion users."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid stamped action in the one brand emerald — the single loud element per screen (Tambah Bahan, Masak Sekarang, form submits). 44px tall, 12px radius, lifts 2px on hover, settles 1px on press.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg>Tambah Bahan</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;background:var(--color-accent,#047857);color:var(--color-paper-raised,#fbf8f0);border:1px solid var(--color-accent-hover,#065f46);border-radius:12px;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);font-size:14px;font-weight:600;line-height:1.2;cursor:pointer;transition:transform 120ms ease-out,box-shadow 120ms ease-out,background 120ms ease-out}.ds-btn-primary:hover{background:var(--color-accent-hover,#065f46);transform:translateY(-2px);box-shadow:1px 1px 0 rgba(33,29,23,.05),5px 10px 18px -8px rgba(33,29,23,.28)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:2px solid var(--color-accent,#047857);outline-offset:2px}.ds-btn-primary:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Card-stock ink-outline button on a rule-strong border for paired and quiet-confirm actions (Batal, Reset Filter). Border darkens to ink-3 and ground lifts to raised paper on hover.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\">Batal</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;background:var(--color-card,#fffefa);color:var(--color-ink,#211d17);border:1px solid var(--color-rule-strong,#c8b998);border-radius:12px;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);font-size:14px;font-weight:600;line-height:1.2;cursor:pointer;transition:transform 120ms ease-out,box-shadow 120ms ease-out,border-color 120ms ease-out,background 120ms ease-out}.ds-btn-secondary:hover{border-color:var(--color-ink-3,#736956);background:var(--color-paper-raised,#fbf8f0);transform:translateY(-2px);box-shadow:1px 1px 0 rgba(33,29,23,.05),5px 10px 18px -8px rgba(33,29,23,.28)}.ds-btn-secondary:active{transform:translateY(1px)}.ds-btn-secondary:focus-visible{outline:2px solid var(--color-accent,#047857);outline-offset:2px}.ds-btn-secondary:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Transparent ink-2 text button for quiet list actions; hover fills raised paper and darkens the label to ink.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/></svg>Hapus Selesai</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;background:transparent;color:var(--color-ink-2,#5c544a);border:1px solid transparent;border-radius:12px;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);font-size:14px;font-weight:600;line-height:1.2;cursor:pointer;transition:transform 120ms ease-out,box-shadow 120ms ease-out,color 120ms ease-out,background 120ms ease-out}.ds-btn-ghost:hover{background:var(--color-paper-raised,#fbf8f0);color:var(--color-ink,#211d17)}.ds-btn-ghost:active{transform:translateY(1px)}.ds-btn-ghost:focus-visible{outline:2px solid var(--color-accent,#047857);outline-offset:2px}.ds-btn-ghost:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "36px rounded-lg glyph button, ink-3 at rest, raised-paper ground and ink on hover. Always ships an aria-label in Indonesian (Edit/Hapus/Tutup/Keluar).",
+      "html": "<button class=\"ds-btn-icon\" type=\"button\" aria-label=\"Tutup dialog\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18M6 6l12 12\"/></svg></button>",
+      "css": ".ds-btn-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:transparent;color:var(--color-ink-3,#736956);border:none;border-radius:8px;cursor:pointer;transition:transform 120ms ease-out,background 120ms ease-out,color 120ms ease-out}.ds-btn-icon:hover{background:var(--color-paper-raised,#fbf8f0);color:var(--color-ink,#211d17)}.ds-btn-icon:active{transform:translateY(1px)}.ds-btn-icon:focus-visible{outline:2px solid var(--color-accent,#047857);outline-offset:2px}.ds-btn-icon:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Card-stock field with a rule-strong stroke, 12px radius, uppercase 12px label above. Focus swaps to a 2px accent outline; error moves the stroke and message to expiry rose and sets aria-invalid.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field__label\" for=\"ds-nama\">Nama bahan</label><input id=\"ds-nama\" class=\"ds-input\" type=\"text\" placeholder=\"Contoh: Telur Ayam\"/></div>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:6px}.ds-field__label{font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--color-ink-2,#5c544a)}.ds-input{width:100%;padding:10px 12px;background:var(--color-card,#fffefa);color:var(--color-ink,#211d17);border:1px solid var(--color-rule-strong,#c8b998);border-radius:12px;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);font-size:14px;line-height:1.5;outline:none;transition:border-color 120ms ease-out}.ds-input::placeholder{color:var(--color-ink-3,#736956)}.ds-input:focus-visible{outline:2px solid var(--color-accent,#047857);outline-offset:2px;border-color:var(--color-rule-strong,#c8b998)}.ds-input[aria-invalid=\"true\"]{border-color:var(--color-stamp-exp,#be123c)}.ds-input[aria-invalid=\"true\"]:focus-visible{outline-color:var(--color-stamp-exp,#be123c)}.ds-field__error{font-size:12px;font-weight:500;color:var(--color-stamp-exp,#be123c)}"
+    },
+    {
+      "name": "Tag Card",
+      "kind": "card",
+      "refersTo": "tag-card",
+      "description": "One ingredient = one kraft tag: card stock, hairline rule, 14px radius, punched hole top-left (hence the 24px left gutter), mono quantity figure, and ± steppers. Lifts 2px on hover, settles 1px on press; out-of-stock rests at 70% opacity.",
+      "html": "<article class=\"ds-tag\"><span class=\"ds-tag__hole\"></span><header class=\"ds-tag__head\"><span class=\"ds-figure-chip\">Sayur & Buah</span><span class=\"ds-btn-icon\" role=\"button\" tabindex=\"0\" aria-label=\"Edit Telur Ayam\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 3a2.8 2.8 0 1 1-4 2.7L7 12l-3 8 8-3 6.3-6A2.8 2.8 0 0 1 21 17\"/></svg></span></header><h3 class=\"ds-tag__title\">Telur Ayam</h3><p class=\"ds-tag__meta\">Kulkas</p><span class=\"ds-stamp ds-stamp--low\">Stok menipis</span><footer class=\"ds-tag__foot\"><p class=\"ds-figure\">6 <span class=\"ds-tag__unit\">butir</span></p><span class=\"ds-stepper\" role=\"button\" tabindex=\"0\" aria-label=\"Kurangi stok Telur Ayam\">−</span><span class=\"ds-stepper\" role=\"button\" tabindex=\"0\" aria-label=\"Tambah stok Telur Ayam\">+</span></footer></article>",
+      "css": ".ds-tag{position:relative;display:flex;flex-direction:column;gap:12px;padding:16px 16px 16px 24px;background:var(--color-card,#fffefa);border:1px solid var(--color-rule,#e2d8c3);border-radius:14px;box-shadow:1px 1px 0 rgba(33,29,23,.04),3px 5px 12px -6px rgba(33,29,23,.18);font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);transition:transform 120ms ease-out,box-shadow 120ms ease-out,border-color 120ms ease-out}.ds-tag:hover{transform:translateY(-2px);box-shadow:1px 1px 0 rgba(33,29,23,.05),5px 10px 18px -8px rgba(33,29,23,.28);border-color:var(--color-rule-strong,#c8b998)}.ds-tag__hole{position:absolute;top:18px;left:9px;width:7px;height:7px;border-radius:999px;background:var(--color-paper,#f4efe3);box-shadow:inset 0 1px 1px rgba(33,29,23,.35),0 0 0 1px var(--color-rule,#e2d8c3)}.ds-tag__head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.ds-tag__title{margin:0;font-size:16px;font-weight:700;letter-spacing:-.025em;color:var(--color-ink,#211d17)}.ds-tag__meta{margin:4px 0 0;font-size:12px;color:var(--color-ink-2,#5c544a)}.ds-tag__foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--color-rule,#e2d8c3)}.ds-tag__unit{font-size:12px;font-weight:500;color:var(--color-ink-2,#5c544a)}.ds-figure{margin:0;font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace);font-variant-numeric:tabular-nums;font-size:20px;font-weight:700;color:var(--color-ink,#211d17)}.ds-figure-chip{display:inline-block;padding:2px 8px;font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace);font-size:11px;font-weight:600;color:var(--color-ink-2,#5c544a);background:var(--color-paper,#f4efe3);border:1px solid var(--color-rule,#e2d8c3);border-radius:6px}.ds-stepper{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:var(--color-card,#fffefa);color:var(--color-ink,#211d17);border:1px solid var(--color-rule-strong,#c8b998);border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;transition:transform 120ms ease-out,border-color 120ms ease-out}.ds-stepper:hover{border-color:var(--color-ink-3,#736956)}.ds-stepper:active{transform:scale(.95)}"
+    },
+    {
+      "name": "Stamp Chip",
+      "kind": "chip",
+      "refersTo": "stamp-chip",
+      "description": "Rubber-stamp state mark: squared 4px cut, 1px border in its own ink, paper-transparent fill, 11px/700 uppercase at 0.06em. Re-inks with a 90ms stamp press on state change; reduced motion rests the press.",
+      "html": "<span class=\"ds-stamp ds-stamp--exp\">Kedaluwarsa</span>",
+      "css": ".ds-stamp{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border:1px solid currentColor;border-radius:4px;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.5;color:var(--color-ink,#211d17)}.ds-stamp--low{color:var(--color-stamp-low,#b45309)}.ds-stamp--exp{color:var(--color-stamp-exp,#be123c)}.ds-stamp--ready{color:var(--color-accent,#047857)}.ds-stamp--press{animation:ds-stamp-in 90ms ease-out}@keyframes ds-stamp-in{from{transform:scale(.94);opacity:.55}to{transform:scale(1);opacity:1}}@media (prefers-reduced-motion: reduce){.ds-stamp--press{animation:none}}"
+    },
+    {
+      "name": "Ledger Stat Cell",
+      "kind": "card",
+      "refersTo": "ledger-cell",
+      "description": "One of the four header ledger cells: micro uppercase label plus a 40px lucide line icon on top, 24px mono figure below, tinted by its own state ink (ink / amber / rose / emerald). Two columns on mobile, four from md.",
+      "html": "<div class=\"ds-ledger\"><div class=\"ds-ledger__row\"><span class=\"ds-ledger__label\">Siap Masak</span><svg class=\"ds-ledger__icon\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 21a1 1 0 0 0 1-1v-5H9v5a1 1 0 0 0 1 1z\"/><path d=\"M6 10a4 4 0 0 1 4-4h1a3 3 0 0 1 3 3v3H6z\"/></svg></div><p class=\"ds-figure ds-figure--lg\">3</p></div>",
+      "css": ".ds-ledger{padding:12px 16px;background:var(--color-card,#fffefa);border:1px solid var(--color-rule,#e2d8c3);border-radius:14px;box-shadow:1px 1px 0 rgba(33,29,23,.04),3px 5px 12px -6px rgba(33,29,23,.18);font-family:var(--font-sans,\"Inter\",system-ui,sans-serif)}.ds-ledger__row{display:flex;align-items:center;justify-content:space-between;gap:8px}.ds-ledger__label{margin:0;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--color-ink-2,#5c544a)}.ds-ledger__icon{color:var(--color-accent,#047857)}.ds-figure{margin:4px 0 0;font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace);font-variant-numeric:tabular-nums;font-weight:700;color:var(--color-ink,#211d17)}.ds-figure--lg{font-size:24px;color:var(--color-accent,#047857)}"
+    },
+    {
+      "name": "Tab Rail",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "Three-column ruled ledger on card stock; the active tab is a solid emerald block with a raised-paper label, inactive tabs are ink-2 with a raised-paper hover. Every tab keeps a 44px minimum and carries aria-current=\"page\" when active.",
+      "html": "<nav class=\"ds-rail\" aria-label=\"Navigasi utama\"><span class=\"ds-tab ds-tab--active\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m7.5 4.27 9 5.15M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"/><path d=\"m3.3 7 8.7 5 8.7-5M12 22V12\"/></svg>Stok Dapur</span><span class=\"ds-tab\">Ide Masakan</span><span class=\"ds-tab\">Belanja</span></nav>",
+      "css": ".ds-rail{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;background:var(--color-card,#fffefa);border:1px solid var(--color-rule,#e2d8c3);border-radius:14px;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif)}.ds-tab{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px;border:1px solid transparent;border-radius:12px;font-size:14px;font-weight:600;color:var(--color-ink-2,#5c544a);cursor:pointer;transition:transform 120ms ease-out,background 120ms ease-out,color 120ms ease-out}.ds-tab:hover{background:var(--color-paper-raised,#fbf8f0);color:var(--color-ink,#211d17)}.ds-tab--active{background:var(--color-accent,#047857);color:var(--color-paper-raised,#fbf8f0);border-color:var(--color-accent-hover,#065f46)}.ds-tab--active:hover{background:var(--color-accent-hover,#065f46);color:var(--color-paper-raised,#fbf8f0)}.ds-tab:focus-visible{outline:2px solid var(--color-accent,#047857);outline-offset:2px}"
+    },
+    {
+      "name": "Modal Slip",
+      "kind": "card",
+      "refersTo": "modal-slip",
+      "description": "A paper slip: the tag treatment at one step more lift, three punch holes along the top edge, hairline-ruled header and footer, scrollable body. Escape closes, Tab traps inside, focus returns to the opener.",
+      "html": "<div class=\"ds-slip\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Tambah Bahan\"><div class=\"ds-slip__holes\"><span></span><span></span><span></span></div><header class=\"ds-slip__head\"><h2 class=\"ds-slip__title\">Tambah Bahan</h2><span class=\"ds-btn-icon\" role=\"button\" tabindex=\"0\" aria-label=\"Tutup dialog\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18M6 6l12 12\"/></svg></span></header><div class=\"ds-slip__body\"><p class=\"ds-slip__text\">Isian stock sheet satu tag.</p></div><footer class=\"ds-slip__foot\"><span class=\"ds-btn-secondary\">Batal</span><span class=\"ds-btn-primary\">Tambah Bahan</span></footer></div>",
+      "css": ".ds-slip{position:relative;display:flex;flex-direction:column;width:100%;max-width:512px;max-height:92dvh;padding:24px 16px 16px;background:var(--color-card,#fffefa);border:1px solid var(--color-rule,#e2d8c3);border-radius:14px;box-shadow:2px 2px 0 rgba(33,29,23,.05),10px 18px 36px -14px rgba(33,29,23,.35);font-family:var(--font-sans,\"Inter\",system-ui,sans-serif)}.ds-slip__holes{position:absolute;inset-inline:0;top:0;display:flex;justify-content:center;gap:40px;padding-top:8px;pointer-events:none}.ds-slip__holes span{width:8px;height:8px;border-radius:999px;background:var(--color-paper,#f4efe3);box-shadow:inset 0 1px 1px rgba(33,29,23,.35),0 0 0 1px var(--color-rule,#e2d8c3)}.ds-slip__head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--color-rule,#e2d8c3)}.ds-slip__title{margin:0;font-size:18px;font-weight:700;letter-spacing:-.025em;color:var(--color-ink,#211d17)}.ds-slip__body{overflow-y:auto;padding:16px 0}.ds-slip__text{margin:0;font-size:14px;color:var(--color-ink-2,#5c544a)}.ds-slip__foot{display:flex;gap:8px;padding-top:12px;border-top:1px solid var(--color-rule,#e2d8c3)}"
+    },
+    {
+      "name": "Toast Note",
+      "kind": "custom",
+      "refersTo": "toast-note",
+      "description": "A stamped note slid onto the sheet from below (160ms toast-in), fixed bottom-center on the tag shape, aria-live polite. Carries an optional accent Undo action and a text close.",
+      "html": "<div class=\"ds-toast\" aria-live=\"polite\"><span class=\"ds-toast__msg\">\"Telur Ayam\" dihapus</span><button class=\"ds-toast__action\" type=\"button\">Urungkan</button><button class=\"ds-toast__close\" type=\"button\" aria-label=\"Tutup notifikasi\">✕</button></div>",
+      "css": ".ds-toast{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;max-width:448px;padding:12px 16px;background:var(--color-card,#fffefa);border:1px solid var(--color-rule,#e2d8c3);border-radius:14px;box-shadow:1px 1px 0 rgba(33,29,23,.04),3px 5px 12px -6px rgba(33,29,23,.18);font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);animation:ds-toast-in 160ms ease-out}.ds-toast__msg{font-size:14px;line-height:1.4;color:var(--color-ink,#211d17)}.ds-toast__action{background:none;border:none;padding:0;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-accent,#047857);cursor:pointer}.ds-toast__action:hover{color:var(--color-accent-hover,#065f46)}.ds-toast__close{background:none;border:none;padding:0;font-size:14px;color:var(--color-ink-3,#736956);cursor:pointer}.ds-toast__close:hover{color:var(--color-ink,#211d17)}.ds-toast__action:focus-visible,.ds-toast__close:focus-visible{outline:2px solid var(--color-accent,#047857);outline-offset:2px}@keyframes ds-toast-in{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}"
+    },
+    {
+      "name": "Empty Sheet",
+      "kind": "custom",
+      "refersTo": "empty-sheet",
+      "description": "A stamped blank sheet: dashed rule-strong border on card stock, a 40px lucide line icon in ink-3, bold headline, one guidance line, exactly one action. Never an emoji, never an illustration.",
+      "html": "<div class=\"ds-empty\"><svg width=\"40\" height=\"40\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"/><path d=\"m3.3 7 8.7 5 8.7-5M12 22V12\"/></svg><h2 class=\"ds-empty__title\">Stok dapur masih kosong</h2><p class=\"ds-empty__text\">Mulai catat bahan pertamamu agar tidak ada yang terlewat atau kedaluwarsa.</p><span class=\"ds-btn-primary\">Tambah Bahan Pertama</span></div>",
+      "css": ".ds-empty{display:flex;flex-direction:column;align-items:center;gap:4px;padding:56px 24px;background:var(--color-card,#fffefa);border:1px dashed var(--color-rule-strong,#c8b998);border-radius:14px;text-align:center;font-family:var(--font-sans,\"Inter\",system-ui,sans-serif);color:var(--color-ink-3,#736956)}.ds-empty__title{margin:12px 0 0;font-size:16px;font-weight:700;color:var(--color-ink,#211d17)}.ds-empty__text{margin:4px 0 0;max-width:384px;font-size:14px;color:var(--color-ink-2,#5c544a)}.ds-empty .ds-btn-primary{margin-top:16px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Kitchen Label-and-Tag Ledger",
+    "overview": "DapurPintar's interface is a kitchen ledger made of paper. Every ingredient is a kraft tag with a punched hole hanging on a ruled sheet; quantities and dates are stamped mono digits; status is a rubber-stamp mark — never a colored chip — and the only saturated color in the app is one brand emerald, reserved for actions. The thesis is operational, not decorative: a cook standing at an open fridge, one-handed and in a hurry, scans a wall of tags and reads state (stok menipis, kedaluwarsa, siap masak) from ink color and stamp form in under two seconds. Warm kraft paper for the ground, ink for the type, hairlines for the structure; depth comes from a single paper-lift shadow with an offset, never from stacked halos. This is a replacement world: the previous 'Clean Organic Modern' system (slate-50 canvas, white cards, emerald-600/rose-600/amber-600 status chips, rounded-2xl cards) was removed wholesale — styles.css defines only the Label & Tag tokens and no slate/emerald-600/rose-600/amber-600 utility survives in apps/web/src.",
+    "keyCharacteristics": [
+      "Kraft paper ground (paper) with raised paper and card stock tones; no pure #fff surfaces except the tag card itself.",
+      "Ink text (ink, ink-2, ink-3) on hairline rules (rule, rule-strong); structure is drawn, not shadowed.",
+      "Every card is a tag: punched hole, paper-lift shadow, one left gutter for the hole.",
+      "Status is a rubber-stamp chip: squared cut, uppercase 11px/700, one ink color, 90ms stamp-in press.",
+      "All quantities, percentages, counts, and dates are mono with tabular figures.",
+      "One accent (emerald) for actions only: primary buttons, the active tab block, cook-ready marks, focus rings.",
+      "No photography and no illustrations ship; icons are lucide line icons in one stroke weight, and empty states use drawn icons, never emoji.",
+      "Flat at rest; a card lifts 2px on hover, settles 1px on press, and the stamp presses in 90ms — all motion rests under prefers-reduced-motion."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Emerald appears on actions only — the primary button, the active tab, the cook-ready mark, focus rings. It never colors a background, a status, or a decoration. Its rarity is what makes the stamp inks read.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stamp Rule",
+        "body": "Status is a rubber-stamp mark, never a filled colored chip. Stamps carry a 1px border in their own ink, a 4px squared cut, and uppercase type; the ink color carries the meaning, the fill stays paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Figure Rule",
+        "body": "Every number a cook acts on — quantity, unit count, match percentage, expiry date, ledger count, step number — is set in mono with tabular figures. Prose stays Inter. If it is a quantity, it is stamped.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Card Family Rule",
+        "body": "Every surface — pantry card, recipe card, ledger cell, tab rail, input, toast, modal slip, stat cell — is the same tag: card stock, hairline rule border, 14px radius, the same paper-lift shadow at rest. There is exactly one card in this system.",
+        "section": "layout"
+      },
+      {
+        "name": "The Paper-Lift Rule",
+        "body": "A shadow is always an offset hairline plus one soft blurred layer, never a centered halo. Rest is flat; lift is a 2px response to the pointer; press is a 1px settle. If it doesn't move, it doesn't shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Punch-Hole Rule",
+        "body": "A tag or slip is marked by its punched holes: 8px paper-colored circles ringed by a hairline rule, inset along the top edge. The 999px pill belongs to punched marks and the scrollbar thumb — nowhere else.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Undo-on-the-Note Rule",
+        "body": "Destructive actions answer with a toast that carries an Undo action (\"Urungkan\") — deletion is never silent and never confirm-dialoged.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do build every surface as the one tag family: card stock, 1px rule border, 14px radius, the paper-lift rest shadow, punched-hole gutter.",
+      "Do reserve emerald for action: primary buttons, the active tab, the cook-ready mark, focus rings.",
+      "Do set every quantity, percentage, count, and date in mono tabular figures.",
+      "Do express status as a stamp chip — squared 4px cut, uppercase 11px/700, one ink color — and let it re-ink with the 90ms press on state change.",
+      "Do keep the motion grammar: 120ms lifts, 1px press settle, 90ms stamp press, 160ms toast slide, and add any new motion to the prefers-reduced-motion block.",
+      "Do theme the browser surfaces (selection, caret, focus ring, scrollbars) and use lucide line icons with aria-label on every icon button.",
+      "Do write UI copy in friendly Indonesian and keep touch targets ≥36px (44px for buttons, tabs, and the shopping checkbox)."
+    ],
+    "donts": [
+      "Don't use filled colored status chips, pastel tints, or pill badges — state is a stamp, never a chip.",
+      "Don't reintroduce the replaced world's tokens: slate canvas, white cards as a second family, emerald-600/rose-600/amber-600 utilities, or rounded-2xl on interactive cards.",
+      "Don't use centered/zero-offset halos, stacked glows, glass, or gradients — the only shadow is the offset paper-lift.",
+      "Don't set numbers in Inter, use photos or illustrations, or reach for emoji in empty or error states.",
+      "Don't spend the accent on decoration — if emerald appears on something that isn't an action, the screen is wrong.",
+      "Don't ship a second radius scale beyond micro marks (4–6px), controls (8–12px), the card family (14px), and punched pills (999px)."
+    ]
+  }
+}

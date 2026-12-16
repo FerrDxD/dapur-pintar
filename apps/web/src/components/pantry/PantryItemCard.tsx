@@ -105,7 +105,7 @@ export const PantryItemCard = memo(function PantryItemCard({
           {isLow ? (
             <span
               className={cn(
-                "stamp text-stamp-low",
+                "stamp text-stamp-low [--stamp-wash:var(--color-stamp-low-soft)]",
                 justChanged && "stamp-press",
               )}
             >
@@ -115,7 +115,7 @@ export const PantryItemCard = memo(function PantryItemCard({
           {isOut ? (
             <span
               className={cn(
-                "stamp text-stamp-exp",
+                "stamp text-stamp-exp [--stamp-wash:var(--color-stamp-exp-soft)]",
                 justChanged && "stamp-press",
               )}
             >
@@ -125,7 +125,7 @@ export const PantryItemCard = memo(function PantryItemCard({
           {expiry !== "none" ? (
             <span
               className={cn(
-                "stamp text-stamp-exp",
+                "stamp text-stamp-exp [--stamp-wash:var(--color-stamp-exp-soft)]",
                 justChanged && "stamp-press",
               )}
             >

@@ -1,5 +1,12 @@
 # UI/UX & Design System Document: DapurPintar
 
+> **Superseded.** This document described the first visual system ("Clean
+> Organic Modern", slate + white cards). The shipped web app now uses the
+> replacement world **"Label & Tag"** (paper ground, ink rules, stamped state,
+> mono quantities) recorded in [`DESIGN.md`](../DESIGN.md) with tokens in
+> [`apps/web/src/styles.css`](../apps/web/src/styles.css). This file is kept
+> for history and for the wireframe/IA thinking that still holds.
+
 | Informasi Dokumen | Detail |
 | :--- | :--- |
 | **Nama Produk** | DapurPintar |

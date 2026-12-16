@@ -33,7 +33,7 @@
   --color-accent: #047857;
   --color-accent-hover: #065f46;
   --color-accent-soft: #e6f1ea;
-  --color-stamp-low: #b45309;
+  --color-stamp-low: #a04e08;
   --color-stamp-low-soft: #fbeedb;
   --color-stamp-exp: #be123c;
   --color-stamp-exp-soft: #fbe3e8;
@@ -123,7 +123,7 @@ a {
   border-top: 1px solid var(--color-rule);
 }
 
-/* Rubber-stamp chip: squared, slightly tracked, one ink color. */
+/* Rubber-stamp chip: squared, slightly tracked, one ink over its wash. */
 .stamp {
   display: inline-flex;
   align-items: center;
@@ -136,6 +136,7 @@ a {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   line-height: 1.5;
+  background-color: var(--stamp-wash, transparent);
 }
 
 .stamp-press {
@@ -193,7 +194,8 @@ a {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .stamp-press {
+  .stamp-press,
+  [class*="animate-"] {
     animation: none;
   }
   .lift,
