@@ -1,5 +1,7 @@
 import { useToastStore } from "../../lib/toast";
+import { cn } from "../../lib/utils";
 
+/** A stamped note slid onto the sheet from below. */
 export function Toaster() {
   const toasts = useToastStore((state) => state.toasts);
   const dismiss = useToastStore((state) => state.dismiss);
@@ -16,9 +18,12 @@ export function Toaster() {
       {toasts.map((item) => (
         <div
           key={item.id}
-          className="pointer-events-auto flex w-full max-w-md items-center justify-between gap-4 rounded-xl bg-slate-900 px-4 py-3 text-sm text-white shadow-lg"
+          className={cn(
+            "tag pointer-events-auto flex w-full max-w-md items-center justify-between gap-4 px-4 py-3",
+            "animate-[toast-in_160ms_ease-out]",
+          )}
         >
-          <span className="leading-snug">{item.message}</span>
+          <span className="text-sm leading-snug text-ink">{item.message}</span>
           <div className="flex shrink-0 items-center gap-2">
             {item.action ? (
               <button
@@ -27,7 +32,7 @@ export function Toaster() {
                   item.action?.onClick();
                   dismiss(item.id);
                 }}
-                className="font-semibold text-emerald-300 hover:text-emerald-200"
+                className="text-xs font-bold uppercase tracking-[0.08em] text-accent hover:text-accent-hover"
               >
                 {item.action.label}
               </button>
@@ -36,7 +41,7 @@ export function Toaster() {
               type="button"
               onClick={() => dismiss(item.id)}
               aria-label="Tutup notifikasi"
-              className="text-slate-400 hover:text-white"
+              className="text-ink-3 hover:text-ink"
             >
               ✕
             </button>

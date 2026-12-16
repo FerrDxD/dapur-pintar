@@ -85,8 +85,8 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
     >
       <div className="space-y-5">
         <section aria-label="Bahan dan stok">
-          <h3 className="mb-2 text-sm font-bold text-slate-900">Bahan</h3>
-          <ul className="divide-y divide-slate-100 rounded-xl border border-slate-100">
+          <h3 className="mb-2 text-sm font-bold text-ink">Bahan</h3>
+          <ul className="divide-y divide-rule overflow-hidden rounded-xl border border-rule">
             {recipe.ingredients.map((ingredient) => {
               const available = getAvailableQuantity(
                 {
@@ -102,29 +102,24 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
               return (
                 <li
                   key={ingredient.id}
-                  className="flex items-center justify-between gap-3 px-3 py-2.5"
+                  className="flex items-center justify-between gap-3 bg-card px-3 py-2.5"
                 >
                   <div className="min-w-0">
-                    <p className="truncate text-sm font-medium text-slate-700">
+                    <p className="truncate text-sm font-medium text-ink">
                       {ingredient.name}
                       {ingredient.isOptional ? (
-                        <span className="ml-1 text-xs font-normal text-slate-400">
-                          (opsional)
-                        </span>
+                        <span className="ml-1 text-xs font-normal text-ink-3">(opsional)</span>
                       ) : null}
                     </p>
-                    <p className="text-xs text-slate-500">
-                      Butuh {formatQuantity(ingredient.requiredQty)} {ingredient.unit} ·
-                      Stok {formatQuantity(available)} {ingredient.unit}
+                    <p className="figure text-xs text-ink-2">
+                      Butuh {formatQuantity(ingredient.requiredQty)} {ingredient.unit} · Stok{" "}
+                      {formatQuantity(available)} {ingredient.unit}
                     </p>
                   </div>
                   {enough ? (
-                    <CheckCircle2
-                      className="size-4 shrink-0 text-emerald-600"
-                      aria-label="Stok cukup"
-                    />
+                    <CheckCircle2 className="size-4 shrink-0 text-accent" aria-label="Stok cukup" />
                   ) : (
-                    <XCircle className="size-4 shrink-0 text-rose-500" aria-label="Stok kurang" />
+                    <XCircle className="size-4 shrink-0 text-stamp-exp" aria-label="Stok kurang" />
                   )}
                 </li>
               );
@@ -133,15 +128,15 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
         </section>
 
         <section aria-label="Langkah memasak">
-          <h3 className="mb-2 text-sm font-bold text-slate-900">Langkah memasak</h3>
+          <h3 className="mb-2 text-sm font-bold text-ink">Langkah memasak</h3>
           {detail.isLoading ? (
             <div className="space-y-2">
               {Array.from({ length: 3 }).map((_, index) => (
-                <div key={index} className="h-5 animate-pulse rounded bg-slate-100" />
+                <div key={index} className="h-5 animate-pulse rounded bg-paper-raised" />
               ))}
             </div>
           ) : detail.isError ? (
-            <p className="text-sm text-rose-600">
+            <p className="text-sm text-stamp-exp">
               Gagal memuat langkah memasak.{" "}
               <button
                 type="button"
@@ -154,8 +149,8 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
           ) : (
             <ol className="space-y-2">
               {(detail.data?.steps ?? []).map((step, index) => (
-                <li key={index} className="flex gap-3 text-sm text-slate-600">
-                  <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-xs font-bold text-emerald-700">
+                <li key={index} className="flex gap-3 text-sm text-ink-2">
+                  <span className="figure flex size-6 shrink-0 items-center justify-center rounded-md border border-rule bg-paper text-xs font-bold text-accent">
                     {index + 1}
                   </span>
                   <span className="leading-relaxed">{step}</span>

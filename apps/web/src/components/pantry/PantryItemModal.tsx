@@ -43,6 +43,7 @@ type PantryItemModalProps = {
   onClose: () => void;
 };
 
+/** The stock sheet for one tag: ruled fields, stamped footer actions. */
 export function PantryItemModal({ open, item, onClose }: PantryItemModalProps) {
   const create = useCreatePantry();
   const update = useUpdatePantry();

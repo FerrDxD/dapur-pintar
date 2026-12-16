@@ -8,10 +8,199 @@
 @import "@fontsource/inter/600.css";
 @import "@fontsource/inter/700.css";
 
+/* ---------------------------------------------------------------------------
+   Design tokens — "Label & Tag" world (see .impeccable/surface-brief.md)
+   Kraft paper ground, ink text and rules, stamped state, mono quantities.
+   --------------------------------------------------------------------------- */
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  /* paper */
+  --color-paper: #f4efe3;
+  --color-paper-raised: #fbf8f0;
+  --color-card: #fffefa;
+  /* ink */
+  --color-ink: #211d17;
+  --color-ink-2: #5c544a;
+  /* ink-3 stays legible at 11-12px on paper and on card: ≥4.7:1 both grounds. */
+  --color-ink-3: #736956;
+  /* rules */
+  --color-rule: #e2d8c3;
+  --color-rule-strong: #c8b998;
+  /* brand / stamp ink */
+  --color-accent: #047857;
+  --color-accent-hover: #065f46;
+  --color-accent-soft: #e6f1ea;
+  --color-stamp-low: #b45309;
+  --color-stamp-low-soft: #fbeedb;
+  --color-stamp-exp: #be123c;
+  --color-stamp-exp-soft: #fbe3e8;
+}
+
+html {
+  color-scheme: light;
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 antialiased;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Browser surfaces belong to the design too. */
+::selection {
+  background: var(--color-ink);
+  color: var(--color-paper-raised);
+}
+
+input,
+textarea,
+select {
+  caret-color: var(--color-accent);
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Thin paper scrollbars instead of the platform default. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-rule-strong) transparent;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-rule-strong);
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 999px;
+}
+
+/* ---------------------------------------------------------------------------
+   The world's primitives
+   --------------------------------------------------------------------------- */
+
+/* A tag: paper surface, hairline rule, punched hole, paper-lift shadow. */
+.tag {
+  position: relative;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-rule);
+  border-radius: 14px;
+  box-shadow:
+    1px 1px 0 rgba(33, 29, 23, 0.04),
+    3px 5px 12px -6px rgba(33, 29, 23, 0.18);
+}
+
+.tag::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--color-paper);
+  box-shadow:
+    inset 0 1px 1px rgba(33, 29, 23, 0.35),
+    0 0 0 1px var(--color-rule);
+}
+
+/* Ruled ledger line, as on a stock sheet. */
+.rule {
+  border-top: 1px solid var(--color-rule);
+}
+
+/* Rubber-stamp chip: squared, slightly tracked, one ink color. */
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+.stamp-press {
+  animation: stamp-in 90ms ease-out;
+}
+
+@keyframes stamp-in {
+  from {
+    transform: scale(0.94);
+    opacity: 0.55;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Numerals set as stamped data. */
+.figure {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* A tag lifts under the pointer and presses down. */
+.lift {
+  transition:
+    transform 120ms ease-out,
+    box-shadow 120ms ease-out,
+    border-color 120ms ease-out;
+}
+
+.lift:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    1px 1px 0 rgba(33, 29, 23, 0.05),
+    5px 10px 18px -8px rgba(33, 29, 23, 0.28);
+  border-color: var(--color-rule-strong);
+}
+
+.press:active {
+  transform: translateY(1px);
+}
+
+/* A stamped note slides onto the sheet from below. */
+@keyframes toast-in {
+  from {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-press {
+    animation: none;
+  }
+  .lift,
+  .press {
+    transition: none;
+  }
+  .lift:hover {
+    transform: none;
+  }
 }

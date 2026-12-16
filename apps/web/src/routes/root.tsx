@@ -22,20 +22,19 @@ export function RootLayout() {
   const session = useSession();
 
   // Paint the app frame immediately (header, tabs, skeleton stats) instead of a
-  // bare spinner: the Largest Contentful Paint no longer has to wait for the
-  // session request and the list payloads that follow it.
+  // bare spinner; Largest Contentful Paint no longer waits for API data.
   if (session.isPending) {
     return <AppFrame displayName={null}>{<BootSkeleton />}</AppFrame>;
   }
 
   if (session.isError) {
     return (
-      <main className="flex min-h-dvh flex-col items-center justify-center gap-3 bg-slate-50 px-4 text-center">
-        <p className="text-sm text-slate-600">Gagal menghubungi server.</p>
+      <main className="flex min-h-dvh flex-col items-center justify-center gap-3 px-4 text-center">
+        <p className="text-sm text-ink-2">Gagal menghubungi server.</p>
         <button
           type="button"
           onClick={() => void session.refetch()}
-          className="rounded-xl bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800"
+          className="lift press rounded-xl border border-accent-hover bg-accent px-4 py-2 text-sm font-semibold text-paper-raised"
         >
           Coba lagi
         </button>
@@ -60,14 +59,14 @@ type StatCard = {
   label: string;
   value: number;
   icon: LucideIcon;
-  tone: string;
+  ink: string;
 };
 
 const STAT_LABELS = ["Total Bahan", "Hampir Habis", "Segera Exp", "Siap Masak"];
 const STAT_ICONS = [Package, AlertTriangle, Clock, ChefHat];
-const STAT_TONES = ["text-slate-900", "text-amber-600", "text-rose-600", "text-emerald-600"];
+const STAT_INKS = ["text-ink", "text-stamp-low", "text-stamp-exp", "text-accent"];
 
-/** Shell that is pure chrome, shared by the boot skeleton and the app. */
+/** Pure chrome: header, ledger stats, tab rail. Shared with the boot state. */
 function AppFrame({
   displayName,
   stats,
@@ -89,28 +88,26 @@ function AppFrame({
 
   return (
     <div className="min-h-dvh">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-rule bg-paper/95 backdrop-blur">
         <div className="mx-auto flex h-14 w-full max-w-6xl items-center justify-between px-4 md:px-6">
-          <div className="flex items-center gap-2">
-            <span className="flex size-8 items-center justify-center rounded-lg bg-emerald-600 text-white">
+          <div className="flex items-center gap-2.5">
+            <span className="flex size-8 items-center justify-center rounded-lg bg-accent text-paper-raised">
               <ChefHat className="size-5" aria-hidden="true" />
             </span>
-            <span className="text-lg font-bold tracking-tight text-slate-900">
-              DapurPintar
-            </span>
+            <span className="text-lg font-bold tracking-tight text-ink">DapurPintar</span>
           </div>
           {displayName === null ? (
-            <div className="h-4 w-20 animate-pulse rounded bg-slate-100" aria-hidden="true" />
+            <div className="h-4 w-20 animate-pulse rounded bg-rule" aria-hidden="true" />
           ) : (
             <div className="flex items-center gap-2">
-              <span className="hidden max-w-40 truncate text-sm text-slate-500 sm:inline">
+              <span className="hidden max-w-40 truncate text-sm text-ink-2 sm:inline">
                 {displayName}
               </span>
               <button
                 type="button"
                 onClick={() => void handleSignOut()}
                 aria-label="Keluar dari akun"
-                className="flex size-9 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-600"
+                className="lift press flex size-9 items-center justify-center rounded-lg text-ink-3 hover:bg-paper-raised hover:text-ink"
               >
                 <LogOut className="size-4" aria-hidden="true" />
               </button>
@@ -120,38 +117,37 @@ function AppFrame({
       </header>
 
       <main className="mx-auto w-full max-w-6xl px-4 pb-16 pt-4 md:px-6 md:pt-6">
+        {/* Ledger cells: mono figures, hairline rules, one ink per state. */}
         <div className="mb-4 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           {STAT_LABELS.map((label, index) => {
             const Icon = STAT_ICONS[index]!;
-            const tone = STAT_TONES[index]!;
+            const ink = STAT_INKS[index]!;
             const stat = stats?.find((item) => item.label === label);
             return (
               <div
                 key={label}
-                className="rounded-2xl border border-slate-200 bg-white px-4 py-3"
+                className="tag rounded-2xl px-4 py-3"
               >
                 <div className="flex items-center justify-between">
-                  <p className="text-xs font-medium text-slate-500">{label}</p>
-                  <Icon className={cn("size-4", tone)} aria-hidden="true" />
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-2">
+                    {label}
+                  </p>
+                  <Icon className={cn("size-4", ink)} aria-hidden="true" />
                 </div>
                 {stat ? (
-                  <p className={cn("mt-1 text-2xl font-bold tabular-nums", tone)}>
-                    {stat.value}
-                  </p>
+                  <p className={cn("figure mt-1 text-2xl font-bold", ink)}>{stat.value}</p>
                 ) : (
-                  <div
-                    className="mt-2 h-7 w-10 animate-pulse rounded bg-slate-100"
-                    aria-hidden="true"
-                  />
+                  <div className="mt-2 h-7 w-10 animate-pulse rounded bg-paper-raised" aria-hidden="true" />
                 )}
               </div>
             );
           })}
         </div>
 
+        {/* The rail: ruled ledger with the active tab as an inked block. */}
         <nav
           aria-label="Navigasi utama"
-          className="mb-4 grid grid-cols-3 gap-1 rounded-2xl border border-slate-200 bg-white p-1"
+          className="mb-4 grid grid-cols-3 gap-1 rounded-2xl border border-rule bg-card p-1"
         >
           {TABS.map((tab) => {
             const active = pathname === tab.to;
@@ -161,10 +157,10 @@ function AppFrame({
                 to={tab.to}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2 text-sm font-semibold transition-colors",
+                  "lift press flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2 text-sm font-semibold transition-colors",
                   active
-                    ? "bg-emerald-700 text-white shadow-sm"
-                    : "text-slate-500 hover:bg-slate-50 hover:text-slate-700",
+                    ? "border border-accent-hover bg-accent text-paper-raised"
+                    : "border border-transparent text-ink-2 hover:bg-paper-raised hover:text-ink",
                 )}
               >
                 <tab.icon className="size-4 shrink-0" aria-hidden="true" />
@@ -172,8 +168,8 @@ function AppFrame({
                 {badges && (badges[tab.label] ?? 0) > 0 ? (
                   <span
                     className={cn(
-                      "rounded-full px-1.5 py-0.5 text-[10px] font-bold tabular-nums",
-                      active ? "bg-white text-emerald-700" : "bg-slate-100 text-slate-600",
+                      "figure rounded-md px-1.5 py-0.5 text-[10px] font-bold",
+                      active ? "bg-paper-raised/20" : "bg-paper text-ink-2",
                     )}
                   >
                     {badges[tab.label]}
@@ -197,7 +193,7 @@ function BootSkeleton() {
     <section aria-label="Memuat stok dapur" aria-busy="true">
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {Array.from({ length: 8 }).map((_, index) => (
-          <div key={index} className="h-44 animate-pulse rounded-2xl bg-slate-100" />
+          <div key={index} className="h-44 animate-pulse rounded-2xl bg-paper-raised" />
         ))}
       </div>
     </section>
@@ -213,20 +209,16 @@ function AppShell({ session }: { session: SessionData }) {
   const recipeList = recipes.data ?? [];
   const shoppingItems = shopping.data ?? [];
 
-  const lowStock = pantryItems.filter(
-    (item) => item.quantity <= item.minThreshold,
-  ).length;
-  const expiring = pantryItems.filter(
-    (item) => expiryStatus(item.expiryDate) !== "none",
-  ).length;
+  const lowStock = pantryItems.filter((item) => item.quantity <= item.minThreshold).length;
+  const expiring = pantryItems.filter((item) => expiryStatus(item.expiryDate) !== "none").length;
   const readyToCook = recipeList.filter((recipe) => recipe.matchPercent === 100).length;
   const shoppingPending = shoppingItems.filter((item) => !item.isChecked).length;
 
   const stats: StatCard[] = [
-    { label: "Total Bahan", value: pantryItems.length, icon: Package, tone: "text-slate-900" },
-    { label: "Hampir Habis", value: lowStock, icon: AlertTriangle, tone: "text-amber-600" },
-    { label: "Segera Exp", value: expiring, icon: Clock, tone: "text-rose-600" },
-    { label: "Siap Masak", value: readyToCook, icon: ChefHat, tone: "text-emerald-600" },
+    { label: "Total Bahan", value: pantryItems.length, icon: Package, ink: "text-ink" },
+    { label: "Hampir Habis", value: lowStock, icon: AlertTriangle, ink: "text-stamp-low" },
+    { label: "Segera Exp", value: expiring, icon: Clock, ink: "text-stamp-exp" },
+    { label: "Siap Masak", value: readyToCook, icon: ChefHat, ink: "text-accent" },
   ];
   const badges: Record<string, number> = {
     "Ide Masakan": readyToCook,

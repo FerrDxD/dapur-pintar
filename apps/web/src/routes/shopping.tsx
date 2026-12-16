@@ -19,6 +19,7 @@ const SOURCE_LABELS: Record<ShoppingSource, string> = {
   RECIPE: "Dari resep",
 };
 
+/** A ruled sheet you tick off: one row per item, mono quantity, ink check. */
 export function ShoppingPage() {
   const { data: items = [], isPending, isError, refetch } = useShopping();
   const create = useCreateShopping();
@@ -30,6 +31,23 @@ export function ShoppingPage() {
   const [name, setName] = useState("");
   const [quantity, setQuantity] = useState("1");
   const [unit, setUnit] = useState<Unit>("pcs");
+
+  const pendingCount = items.filter((item) => !item.isChecked).length;
+
+  // Virtualized list: only rows inside the viewport are rendered, so a long
+  // list costs the same as a short one.
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const virtualizer = useVirtualizer({
+    count: items.length,
+    getScrollElement: () => scrollRef.current,
+    estimateSize: () => 64,
+    overscan: 4,
+  });
+
+  const toggleItem = useCallback(
+    (id: string, isChecked: boolean) => toggle.mutate({ id, isChecked }),
+    [toggle],
+  );
 
   const handleAdd = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -47,23 +65,6 @@ export function ShoppingPage() {
     );
   };
 
-  const pendingCount = items.filter((item) => !item.isChecked).length;
-
-  // Virtualized list: only the rows inside the scroll viewport are rendered,
-  // so a 500-item shopping list costs the same as a 10-item one.
-  const scrollRef = useRef<HTMLDivElement>(null);
-  const virtualizer = useVirtualizer({
-    count: items.length,
-    getScrollElement: () => scrollRef.current,
-    estimateSize: () => 64,
-    overscan: 4,
-  });
-
-  const toggleItem = useCallback(
-    (id: string, isChecked: boolean) => toggle.mutate({ id, isChecked }),
-    [toggle],
-  );
-
   return (
     <section aria-label="Daftar Belanja">
       <form onSubmit={handleAdd} className="mb-3 flex flex-col gap-2 sm:flex-row">
@@ -72,7 +73,7 @@ export function ShoppingPage() {
           onChange={(event) => setName(event.target.value)}
           placeholder="Tambah item belanja..."
           aria-label="Nama item belanja"
-          className="flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none transition placeholder:text-slate-400 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20"
+          className="flex-1 rounded-xl border border-rule-strong bg-card px-3 py-2.5 text-sm text-ink outline-none transition placeholder:text-ink-3 focus:outline-accent"
         />
         <div className="flex gap-2">
           <input
@@ -83,13 +84,13 @@ export function ShoppingPage() {
             value={quantity}
             onChange={(event) => setQuantity(event.target.value)}
             aria-label="Jumlah item belanja"
-            className="w-24 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20"
+            className="figure w-24 rounded-xl border border-rule-strong bg-card px-3 py-2.5 text-sm text-ink outline-none focus:outline-accent"
           />
           <select
             value={unit}
             onChange={(event) => setUnit(event.target.value as Unit)}
             aria-label="Satuan item belanja"
-            className="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20"
+            className="rounded-xl border border-rule-strong bg-card px-3 py-2.5 text-sm text-ink outline-none focus:outline-accent"
           >
             {UNITS.map((value) => (
               <option key={value} value={value}>
@@ -104,8 +105,13 @@ export function ShoppingPage() {
         </div>
       </form>
 
-      <div className="mb-4 flex flex-wrap gap-2">
-        <Button variant="secondary" size="sm" onClick={() => sync.mutate()} disabled={sync.isPending}>
+      <div className="mb-4 flex flex-wrap items-center gap-2">
+        <Button
+          variant="secondary"
+          size="sm"
+          onClick={() => sync.mutate()}
+          disabled={sync.isPending}
+        >
           <RefreshCw className={cn("size-4", sync.isPending && "animate-spin")} aria-hidden="true" />
           Tarik Stok Menipis
         </Button>
@@ -113,29 +119,27 @@ export function ShoppingPage() {
           <Trash2 className="size-4" aria-hidden="true" />
           Hapus Selesai
         </Button>
-        <span className="ml-auto self-center text-xs text-slate-400">
-          {pendingCount} item belum dibeli
-        </span>
+        <span className="figure ml-auto text-xs text-ink-3">{pendingCount} item belum dibeli</span>
       </div>
 
       {isPending ? (
         <div className="space-y-2">
           {Array.from({ length: 4 }).map((_, index) => (
-            <div key={index} className="h-14 animate-pulse rounded-xl bg-slate-100" />
+            <div key={index} className="h-14 animate-pulse rounded-xl bg-paper-raised" />
           ))}
         </div>
       ) : isError ? (
-        <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center text-sm text-rose-700">
+        <div className="rounded-2xl border border-rule bg-card p-6 text-center text-sm text-ink-2">
           Gagal memuat daftar belanja.{" "}
           <button type="button" onClick={() => void refetch()} className="font-semibold underline">
             Coba lagi
           </button>
         </div>
       ) : items.length === 0 ? (
-        <div className="flex flex-col items-center rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-14 text-center">
-          <ShoppingCart className="size-10 text-slate-300" aria-hidden="true" />
-          <h2 className="mt-3 text-base font-bold text-slate-900">Daftar belanja kosong</h2>
-          <p className="mt-1 max-w-sm text-sm text-slate-500">
+        <div className="flex flex-col items-center rounded-2xl border border-dashed border-rule-strong bg-card px-6 py-14 text-center">
+          <ShoppingCart className="size-10 text-ink-3" aria-hidden="true" />
+          <h2 className="mt-3 text-base font-bold text-ink">Daftar belanja kosong</h2>
+          <p className="mt-1 max-w-sm text-sm text-ink-2">
             Tambah item manual, atau tarik bahan yang stoknya menipis dari dapur.
           </p>
         </div>
@@ -146,10 +150,7 @@ export function ShoppingPage() {
           aria-label="Daftar item belanja"
           role="list"
         >
-          <ul
-            className="relative w-full"
-            style={{ height: `${virtualizer.getTotalSize()}px` }}
-          >
+          <ul className="relative w-full" style={{ height: `${virtualizer.getTotalSize()}px` }}>
             {virtualizer.getVirtualItems().map((virtualRow) => {
               const item = items[virtualRow.index];
               if (!item) {
@@ -165,31 +166,29 @@ export function ShoppingPage() {
                 >
                   <div
                     className={cn(
-                      "flex items-center gap-2 rounded-xl border bg-white px-2 py-1.5 transition",
-                      item.isChecked ? "border-slate-100 opacity-60" : "border-slate-200",
+                      "lift flex items-center gap-2 rounded-xl border bg-card px-2 py-1.5",
+                      item.isChecked ? "border-rule opacity-70" : "border-rule-strong",
                     )}
                   >
                     <label className="flex size-10 shrink-0 cursor-pointer items-center justify-center">
                       <input
                         type="checkbox"
                         checked={item.isChecked}
-                        onChange={(event) =>
-                          toggleItem(item.id, event.target.checked)
-                        }
+                        onChange={(event) => toggleItem(item.id, event.target.checked)}
                         aria-label={`Tandai ${item.itemName} ${item.isChecked ? "belum dibeli" : "sudah dibeli"}`}
-                        className="size-5 accent-emerald-600"
+                        className="size-5 accent-[var(--color-accent)]"
                       />
                     </label>
                     <div className="min-w-0 flex-1">
                       <p
                         className={cn(
                           "truncate text-sm font-medium",
-                          item.isChecked ? "text-slate-400 line-through" : "text-slate-800",
+                          item.isChecked ? "text-ink-3 line-through" : "text-ink",
                         )}
                       >
                         {item.itemName}
                       </p>
-                      <p className="text-xs text-slate-400">
+                      <p className="figure text-xs text-ink-3">
                         {formatQuantity(item.quantity)} {item.unit} · {SOURCE_LABELS[item.source]}
                       </p>
                     </div>
@@ -197,7 +196,7 @@ export function ShoppingPage() {
                       type="button"
                       onClick={() => remove.mutate(item.id)}
                       aria-label={`Hapus ${item.itemName} dari daftar belanja`}
-                      className="flex size-10 shrink-0 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-rose-600"
+                      className="lift press flex size-10 shrink-0 items-center justify-center rounded-lg text-ink-3 hover:bg-paper-raised hover:text-stamp-exp"
                     >
                       <Trash2 className="size-4" aria-hidden="true" />
                     </button>

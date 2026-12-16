@@ -15,8 +15,8 @@ export default defineConfig({
         short_name: "DapurPintar",
         description: "Asisten manajemen dapur & perencana masakan",
         lang: "id",
-        theme_color: "#059669",
-        background_color: "#F8FAFC",
+        theme_color: "#047857",
+        background_color: "#f4efe3",
         display: "standalone",
         start_url: "/",
         icons: [

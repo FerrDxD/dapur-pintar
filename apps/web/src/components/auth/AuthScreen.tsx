@@ -20,6 +20,7 @@ function authErrorMessage(mode: Mode, status: number | undefined): string {
   return "Terjadi kesalahan. Silakan coba lagi.";
 }
 
+/** The gate: a kraft tag with the stamped wordmark and a punched edge. */
 export function AuthScreen() {
   const queryClient = useQueryClient();
   const [mode, setMode] = useState<Mode>("signin");
@@ -54,22 +55,33 @@ export function AuthScreen() {
   }
 
   return (
-    <main className="flex min-h-dvh items-center justify-center bg-slate-50 px-4 py-10">
+    <main className="flex min-h-dvh items-center justify-center px-4 py-10">
       <div className="w-full max-w-sm">
-        <div className="mb-6 flex flex-col items-center text-center">
-          <span className="flex size-14 items-center justify-center rounded-2xl bg-emerald-600 text-white shadow-lg shadow-emerald-600/25">
+        <div className="mb-7 flex flex-col items-center text-center">
+          <span className="flex size-14 items-center justify-center rounded-2xl bg-accent text-paper-raised shadow-[2px_2px_0_rgba(33,29,23,0.08),6px_10px_20px_-8px_rgba(4,120,87,0.45)]">
             <ChefHat className="size-8" aria-hidden="true" />
           </span>
-          <h1 className="mt-4 text-2xl font-bold tracking-tight text-slate-900">
-            DapurPintar
-          </h1>
-          <p className="mt-1 text-sm text-slate-500">
-            Kelola stok dapur, temukan ide masakan, belanja lebih cerdas.
+          <h1 className="mt-4 text-3xl font-bold tracking-tight text-ink">DapurPintar</h1>
+          <p className="mt-2 text-sm text-ink-2">
+            Catat stok dapur, temukan resep dari bahan yang ada, belanja seperlunya.
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <div className="mb-5 grid grid-cols-2 gap-1 rounded-xl bg-slate-100 p-1">
+        <div className="tag rounded-2xl p-5 pt-7 shadow-[2px_2px_0_rgba(33,29,23,0.05),10px_18px_36px_-14px_rgba(33,29,23,0.3)]">
+          <div className="pointer-events-none absolute inset-x-0 top-0 flex justify-center gap-10 pt-2">
+            {Array.from({ length: 3 }).map((_, index) => (
+              <span
+                key={index}
+                className="block size-2 rounded-full bg-paper shadow-[inset_0_1px_1px_rgba(33,29,23,0.35),0_0_0_1px_var(--color-rule)]"
+              />
+            ))}
+          </div>
+
+          <div
+            className="mb-5 grid grid-cols-2 gap-1 rounded-xl border border-rule bg-paper p-1"
+            role="tablist"
+            aria-label="Pilih masuk atau daftar"
+          >
             {(
               [
                 { value: "signin", label: "Masuk" },
@@ -79,12 +91,13 @@ export function AuthScreen() {
               <button
                 key={tab.value}
                 type="button"
+                role="tab"
+                aria-selected={mode === tab.value}
                 onClick={() => switchMode(tab.value)}
-                aria-pressed={mode === tab.value}
                 className={
                   mode === tab.value
-                    ? "rounded-lg bg-white px-3 py-2 text-sm font-semibold text-slate-900 shadow-sm"
-                    : "rounded-lg px-3 py-2 text-sm font-medium text-slate-500 hover:text-slate-700"
+                    ? "rounded-lg border border-accent-hover bg-accent px-3 py-2 text-sm font-semibold text-paper-raised"
+                    : "rounded-lg px-3 py-2 text-sm font-medium text-ink-2 hover:text-ink"
                 }
               >
                 {tab.label}
@@ -124,7 +137,10 @@ export function AuthScreen() {
               minLength={8}
             />
             {error ? (
-              <p role="alert" className="rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-700">
+              <p
+                role="alert"
+                className="stamp w-full justify-center border-stamp-exp/40 bg-stamp-exp-soft py-2 text-stamp-exp"
+              >
                 {error}
               </p>
             ) : null}
@@ -134,9 +150,7 @@ export function AuthScreen() {
             </Button>
           </form>
         </div>
-        <p className="mt-4 text-center text-xs text-slate-400">
-          Data dapurmu tersimpan aman per akun.
-        </p>
+        <p className="mt-4 text-center text-xs text-ink-3">Data dapurmu tersimpan aman per akun.</p>
       </div>
     </main>
   );
