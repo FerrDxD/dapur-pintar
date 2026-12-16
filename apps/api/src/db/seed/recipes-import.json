@@ -1,0 +1,5009 @@
+{
+  "source": "TheMealDB + kurasi DapurPintar",
+  "count": 55,
+  "recipes": [
+    {
+      "mealdbId": "52795",
+      "judul": "Ayam Handi Kari",
+      "kategori": "Kari",
+      "prepTimeMins": 64,
+      "ingredients": [
+        {
+          "name": "Ayam",
+          "quantity": 1.2,
+          "unit": "kg",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Tomat",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 8,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jahe Halus",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Biji Jintan",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Biji Ketumbar",
+          "quantity": 3,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bubuk Cabai",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Hijau",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Yogurt",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Krim",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Panaskan minyak, goreng irisan bawang merah sampai cokelat keemasan, angkat dan sisihkan.",
+        "Di wajan yang sama, tumis bawang putih cincang sebentar lalu masukkan tomat, masak sampai lembut sekitar 5 menit.",
+        "Masukkan kembali bawang goreng, tambahkan pasta jahe dan tumis sampai harum.",
+        "Masukkan biji jintan, biji ketumbar, dan cabai hijau, aduk cepat.",
+        "Tambahkan bubuk kunyit dan bubuk cabai, tumis bumbu dua menit sampai matang.",
+        "Masukkan potongan ayam, bumbui garam, masak ditutup dengan api sedang-kecil sekitar 15 menit sampai ayam hamp matang.",
+        "Setelah minyak mulai terpisah dari bumbu, tuangi yogurt sedikit demi sedikit dengan api paling kecil agar tidak pecah.",
+        "Terakhir tuang krim, aduk rata, taburi garam masala dan sisa biji ketumbar.",
+        "Sajikan hangat dengan roti naan, roti canai, atau nasi putih."
+      ]
+    },
+    {
+      "mealdbId": "52937",
+      "judul": "Ayam Jerk dengan Nasi Kacang",
+      "kategori": "Ayam",
+      "prepTimeMins": 46,
+      "ingredients": [
+        {
+          "name": "Paha Ayam",
+          "quantity": 12,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 0.5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 1,
+          "unit": "ikat",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 3,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 0.5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Thyme",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bubuk Allspice",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras Basmati",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 1,
+          "unit": "ikat",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Thyme",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 2,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bubuk Allspice",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kacang Merah",
+          "quantity": 800,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Haluskan bawang merah, bawang putih, cabai habanero, thyme, dan semua bubuk rempah jadi pasta jerk.",
+        "Lumuri ayam dengan pasta, diamkan di kulkas minimal 2 jam atau semalaman.",
+        "Panggang ayam 180 derajat celsius sampai matang dan sedikit gosong, sekitar 45 menit.",
+        "Masak beras dengan santan, air, kacang merah, daun bawang, thyme, dan garam sampai matang.",
+        "Sajikan ayam jerk di atas nasi kacang dengan sisa kuahnya."
+      ]
+    },
+    {
+      "mealdbId": "52831",
+      "judul": "Ayam Karaage",
+      "kategori": "Ayam",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Ayam",
+          "quantity": 450,
+          "unit": "gram",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 1,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Sake",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 80,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Lemon",
+          "quantity": 80,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Campur jahe parut, bawang putih cincang, kecap asin, sake, dan gula, aduk rata.",
+        "Masukkan potongan ayam, aduk sampai tercelup rata, tutup dan simpan di kulkas minimal 1 jam.",
+        "Panaskan minyak goreng secukupnya sampai suhu 180 derajat celsius.",
+        "Balur ayam dengan tepung tapioka sampai semua sisi tertutup.",
+        "Goreng ayam bertahap sampai kuning kecokelatan dan matang, angkat dan tiriskan.",
+        "Goreng sekali lagi sebentar supaya lebih renyah, lalu sajikan dengan irisan lemon."
+      ]
+    },
+    {
+      "mealdbId": "52945",
+      "judul": "Ayam Kung Pao",
+      "kategori": "Ayam",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Sake",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Minyak Wijen",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tepung Jagung",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Ayam",
+          "quantity": 500,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bubuk Cabai",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cuka Beras",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 6,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kacang Tanah",
+          "quantity": 100,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Campur sake, kecap asin, minyak wijen, dan larutan tepung maizena, bagi menjadi dua bagian.",
+        "Marinasi potongan ayam dengan setengah campuran saus, tutup dan diamkan di kulkas 30 menit.",
+        "Panaskan wajan, masukkan sisa campuran saus, bubuk cabai, cuka beras, dan gula merah, masak sampai mengental dan harum.",
+        "Masukkan daun bawang, bawang putih, dan kacang tanah, aduk beberapa saat.",
+        "Tumis ayam di wajan terpisah sampai matang dan kecokelatan.",
+        "Tuang ayam ke saus yang sudah harum, aduk sampai semua terbalut saus dan agak kental, sajikan dengan nasi."
+      ]
+    },
+    {
+      "mealdbId": "53201",
+      "judul": "Ayam Tumis Cabai Kemangi",
+      "kategori": "Ayam",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Minyak Goreng",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Ayam",
+          "quantity": 450,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Kemangi",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Panaskan wajan sampai benar-benar panas, tuang 1 sdm minyak.",
+        "Tumis ayam dengan api besar 8–10 menit sampai kecokelatan di semua sisi, angkat dan sisihkan.",
+        "Panaskan kembali wajan dengan sisa minyak, tumis bawang putih dan bawang merah 3 menit sampai kuning keemasan.",
+        "Masukkan kembali ayam, tambahkan cabai, kecap ikan, kecap asin, dan gula.",
+        "Aduk dengan api besar 8–10 menit sampai ayam matang dan bumbu meresap.",
+        "Masukkan daun kemangi, aduk sebentar, lalu sajikan dengan nasi hangat."
+      ]
+    },
+    {
+      "mealdbId": "53043",
+      "judul": "Bakwan Ikan Portugis",
+      "kategori": "Seafood",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Kentang",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Hijau",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Biji Jintan",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 3,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tepung Terigu",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Tepung Roti",
+          "quantity": 75,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Haluskan daging ikan dengan bawang merah, bawang putih, ketumbar, dan merica.",
+        "Campur dengan tepung, telur, susu, dan minyak sampai jadi adonan kental.",
+        "Bentuk adunan jadi bulat pipih, letakkan selembar daun ketumbar di atasnya.",
+        "Goreng dalam minyak panas sampai kuning kecokelatan, angkat dan tiriskan.",
+        "Sajikan dengan nasi dan sambal."
+      ]
+    },
+    {
+      "mealdbId": "53473",
+      "judul": "Bayam Kari",
+      "kategori": "Sayur",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Bayam",
+          "quantity": 1,
+          "unit": "ikat",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tomat",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bubuk Kari",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 60,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Cuci bayam sampai bersih, potong-potong.",
+        "Tumis bawang merah dan bawang putih sampai harum.",
+        "Masukkan bubuk kari, kunyit, dan cabai, tumis 1 menit sampai wangi.",
+        "Masukkan bayam, aduk cepat sampai layu, tambahkan sedikit air.",
+        "Bumbi garam dan air jeruk nipis, koreksi rasa.",
+        "Sajikan hangat dengan nasi."
+      ]
+    },
+    {
+      "mealdbId": "52956",
+      "judul": "Bubur Ayam Jahe",
+      "kategori": "Bubur",
+      "prepTimeMins": 82,
+      "ingredients": [
+        {
+          "name": "Ayam",
+          "quantity": 8,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Beras",
+          "quantity": 120,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 1920,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Marinasi ayam dengan garam, merica, dan air jahe, diamkan 15 menit.",
+        "Bilas beras dua kali sampai airnya jernih, lalu tiriskan.",
+        "Masak beras dengan 8 gelas air di api besar sampai mendidih.",
+        "Kecilkan api dan aduk sekali setiap 8–10 menit selama 20–25 menit sampai bubur jadi dan kental.",
+        "Masukkan ayam yang sudah dimarinasi, masak 10 menit lagi dengan api kecil sampai ayam matang.",
+        "Taburi daun bawang dan irisan jahe, beri sejumput garam dan merica, aduk sebentar.",
+        "Sajikan hangat dalam mangkuk, boleh ditambah daun ketumbar di atasnya."
+      ]
+    },
+    {
+      "mealdbId": "53228",
+      "judul": "Ikan Karamel Vietnam",
+      "kategori": "Seafood",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Kecap Ikan",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Pak Choi",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Lemon",
+          "quantity": 0.5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Lumuri ikan dengan kecap ikan, garam, dan merica, diamkan 15 menit.",
+        "Buat karamel: panaskan gula dengan sedikit air sampai kecokelatan, hati-hati jangan sampai gosong.",
+        "Masukkan jahe, cabai, dan air perasan lemon ke karamel, aduk sampai larut.",
+        "Masukkan ikan, masak dengan api sedang sambil sesekali disiram saus sampai ikan matang dan saus mengental.",
+        "Taburi daun ketumbar dan sajikan dengan nasi hangat."
+      ]
+    },
+    {
+      "mealdbId": "52809",
+      "judul": "Ikan Recheado",
+      "kategori": "Seafood",
+      "prepTimeMins": 82,
+      "ingredients": [
+        {
+          "name": "Ikan Kembung",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 18,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 8,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jintan",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kunyit",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kayu Manis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cengkeh",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kapulaga",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cuka",
+          "quantity": 2.5,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Haluskan cabai merah, bawang merah, bawang putih, ketumbar, dan jahe jadi bumbu recheado.",
+        "Beri sedikit garam dan air asam jawa, aduk rata.",
+        "Lumuri ikan dengan bumbu, diamkan 30 menit.",
+        "Panaskan minyak, goreng atau panggang ikan sampai matang dan sedikit gosong.",
+        "Sajikan dengan nasi putih dan sambal."
+      ]
+    },
+    {
+      "mealdbId": "52827",
+      "judul": "Kari Daging Massaman",
+      "kategori": "Kari",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Kacang Tanah",
+          "quantity": 85,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan Kental",
+          "quantity": 400,
+          "unit": "bungkus",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Pasta Kari",
+          "quantity": 4,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daging Sapi",
+          "quantity": 600,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 450,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kayu Manis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Pasta Asam Jawa",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras Pandan",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis pasta kari massaman dengan santan sampai harum.",
+        "Masukkan potongan daging sapi, aduk sampai berubah warna.",
+        "Tambahkan kentang, kacang tanah, dan sisa santan.",
+        "Masak dengan api kecil sampai daging empuk dan kuah mengental sekitar 1 jam.",
+        "Bumbi dengan kecap ikan, gula aren, dan air asam jawa, koreksi rasa.",
+        "Sajikan dengan nasi hangat."
+      ]
+    },
+    {
+      "mealdbId": "52814",
+      "judul": "Kari Hijau Thailand",
+      "kategori": "Kari",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Kentang",
+          "quantity": 225,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Buncis",
+          "quantity": 100,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 1,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Pasta Kari Hijau",
+          "quantity": 4,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Ayam",
+          "quantity": 450,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Kemangi",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus kentang 5 menit, masukkan buncis dan rebus 3 menit lagi, tiriskan.",
+        "Panaskan minyak di wajan sampai sangat panas, tumis bawang putih sampai kuning keemasan (jangan sampai gosong).",
+        "Masukkan pasta kari hijau, aduk beberapa detik sampai bumbu harum.",
+        "Tuang santan, biarkan mendidih pelan.",
+        "Masukkan kecap ikan dan gula, lalu potongan ayam, kecilkan api dan masak tertutup 8 menit sampai ayam matang.",
+        "Masukkan kentang dan buncis, panaskan sebentar dalam santan, lalu tambahkan daun jeruk purut dan daun kemangi.",
+        "Sajikan dengan nasi putih hangat."
+      ]
+    },
+    {
+      "mealdbId": "53495",
+      "judul": "Kari Ikan Amok",
+      "kategori": "Kari",
+      "prepTimeMins": 70,
+      "ingredients": [
+        {
+          "name": "Santan",
+          "quantity": 1,
+          "unit": "bungkus",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Pasta Kari Merah",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Ayam",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Jeruk Purut",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Daun Ketumbar",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Blender bumbu: bawang merah, bawang putih, jahe, kunyit, dan cabai sampai halus.",
+        "Campur ikan potong dadu dengan bumbu halus dan santan.",
+        "Tambahkan daun jeruk purut dan garam, aduk rata.",
+        "Tuang ke mangkuk tahan panas atau bungkus daun pisang.",
+        "Kukus 20–25 menit sampai ikan matang dan kuah agak kental.",
+        "Sajikan dengan nasi hangat."
+      ]
+    },
+    {
+      "mealdbId": "53498",
+      "judul": "Kari Merah Kamboja",
+      "kategori": "Kari",
+      "prepTimeMins": 82,
+      "ingredients": [
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Paha Ayam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 3,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Pasta Kari Merah",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 1,
+          "unit": "bungkus",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Ayam",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Kemangi",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Tumis pasta kari merah dengan bawang merah sampai harum.",
+        "Masukkan daging dan santan, aduk perlahan.",
+        "Tambahkan kentang, wortel, dan kacang panjang.",
+        "Masak api kecil sampai daging empuk dan kuah berminyak sekitar 40 menit.",
+        "Bumbi kecap ikan dan gula aren, koreksi rasa.",
+        "Sajikan dengan nasi hangat."
+      ]
+    },
+    {
+      "mealdbId": "53192",
+      "judul": "Kari Panang Ayam",
+      "kategori": "Kari",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Santan",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Dada Ayam",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Buncis",
+          "quantity": 100,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Kemangi",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras Pandan",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 6,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Terasi",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 4,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Lengkuas",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Serai",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bubuk Pala",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bubuk Ketumbar",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bubuk Jintan",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kacang Tanah",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Didihkan santan kental dengan pasta kari panang sambil terus diaduk sampai berminyak.",
+        "Masukkan potongan ayam, masak api kecil sampai ayam matang dan empuk.",
+        "Tambahkan kacang tanah, gula aren, dan kecap ikan, aduk sampai kuah mengental.",
+        "Masukkan daun jeruk purut, masak 2 menit lagi.",
+        "Sajikan dengan nasi putih hangat."
+      ]
+    },
+    {
+      "mealdbId": "53034",
+      "judul": "Katsudon",
+      "kategori": "Ayam",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daging Babi",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Sayur",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Mirin",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Lumuri potongan ayam dengan garam dan merica, lalu balur dengan tepung, telur kocok, dan panko.",
+        "Goreng ayam sampai kuning keemasan dan matang, tiriskan dan potong-potong.",
+        "Tumis bawang merah dengan dashi sampai layu, tuang campuran kecap dan mirin.",
+        "Tuang telur kocok perlahan ke wajan, masak sampai setengah matang jangan diaduk.",
+        "Sajikan di atas nasi hangat."
+      ]
+    },
+    {
+      "mealdbId": "52821",
+      "judul": "Laksa Udang",
+      "kategori": "Mi",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Minyak Zaitun",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Pasta Kari Merah",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Sayur Bubuk",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 400,
+          "unit": "bungkus",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Mi Beras",
+          "quantity": 100,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Udang",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus mi lebar, bilas dingin, sisihkan.",
+        "Tumis pasta laksa dengan santan sampai harum.",
+        "Tuang kaldu ayam, masak sampai mendidih dan bumbu meresap.",
+        "Masukkan udang, masak sampai matang, jangan terlalu lama.",
+        "Tata mi dalam mangkuk, siram kuah laksa dan udang di atasnya.",
+        "Taburi tauge, daun ketumbar, dan potongan jeruk nipis."
+      ]
+    },
+    {
+      "mealdbId": "53048",
+      "judul": "Mi Goreng Mamak",
+      "kategori": "Mi",
+      "prepTimeMins": 52,
+      "ingredients": [
+        {
+          "name": "Kacang Tanah",
+          "quantity": 50,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 15,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Udang",
+          "quantity": 10,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 5,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air",
+          "quantity": 750,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Pasta Asam Jawa",
+          "quantity": 0.5,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 250,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kubis",
+          "quantity": 30,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Sawi",
+          "quantity": 30,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tahu",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Mi",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Rebus mi sampai setengah matang, tiriskan.",
+        "Tumis bawang putih, cabai, dan bawang merah sampai harum.",
+        "Masukkan ayam, masak sampai kecokelatan.",
+        "Tambahkan sayuran dan mi, tuangi kecap manis, kecap asin, dan sedikit saus tiram.",
+        "Aduk dengan api besar sampai mi gosong sedikit dan bumbu meresap.",
+        "Sajikan dengan irisan lemon dan acar."
+      ]
+    },
+    {
+      "mealdbId": "52774",
+      "judul": "Mi Pad See Ew",
+      "kategori": "Mi",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Kecap Asin",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Saus Tiram",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Cuka Putih",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 2,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Ayam",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Sawi",
+          "quantity": 960,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Campur kecap asin, saus tiram, cuka putih, gula, dan sedikit air jadi saus, sisihkan.",
+        "Panaskan wajan dengan api besar, tumis bawang putih cincang sampai harum.",
+        "Masukkan ayam dan batang sawi, masak sampai ayam kecokelatan.",
+        "Sorong ke pinggir wajan, masukkan telur, orak-arik sampai setengah matang.",
+        "Masukkan mi dan daun sawi, tuangi saus, aduk cepat sampai mi berwarna gelap dan layu.",
+        "Sajikan segera selagi panas dengan cabai rawit."
+      ]
+    },
+    {
+      "mealdbId": "53209",
+      "judul": "Mi Udang Pedas Thailand",
+      "kategori": "Mi",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Mi Beras",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Wijen",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Udang",
+          "quantity": 450,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "ikat",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Mint",
+          "quantity": 0.5,
+          "unit": "gram",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kacang Tanah",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus mi lebar sampai setengah matang, tiriskan.",
+        "Panaskan wajan, tumis bawang putih dan cabai sampai harum.",
+        "Masukkan udang, masak sampai berubah warna.",
+        "Tambahkan pasta kari hijau, kecap asin, dan sedikit gula.",
+        "Masukkan mi, aduk rata sampai mi menyerap bumbu.",
+        "Taburi daun kemangi dan sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "53358",
+      "judul": "Nasi Ayam Mandi",
+      "kategori": "Nasi",
+      "prepTimeMins": 64,
+      "ingredients": [
+        {
+          "name": "Ayam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras Basmati",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 960,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 4,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cabai Hijau",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kapulaga",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cengkeh",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kayu Manis",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Salam",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Bersihkan ayam, marinasi sebentar dengan garam, kunyit, dan sedikit minyak.",
+        "Bilas dan rendam beras basmati 20–30 menit, lalu tiriskan.",
+        "Panaskan minyak, tumis bawang merah cincang sampai kuning, tambahkan bawang putih dan cabai hijau, masak 1–2 menit.",
+        "Masukkan rempah utuh: kapulaga, cengkeh, kayu manis, dan daun salam, lalu bubuk ketumbar dan jintan, aduk sampai harum.",
+        "Masukkan ayam, tumis sebentar sampai berubah warna, lalu tuang air secukupnya sampai ayam terendam.",
+        "Masak dengan api kecil sampai ayam hampil matang, angkat ayam dan sisihkan.",
+        "Tuang rendaman beras ke kaldu yang tersisa (takaran cairnya kira-kira 1,5 kali volume beras), didihkan lalu kecilkan api, tutup, dan masak sampai nasi setengah matang.",
+        "Letakkan ayam di atas nasi, tutup rapat, dan kukus dengan api kecil 10–15 menit supaya bumbu meresap.",
+        "Sajikan dengan bawang goreng, daun ketumbar, dan sambal atau acar mentimun."
+      ]
+    },
+    {
+      "mealdbId": "53095",
+      "judul": "Nasi Daging Syria",
+      "kategori": "Nasi",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Mentega",
+          "quantity": 60,
+          "unit": "ml",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daging Cincang",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bubuk Allspice",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kayu Manis",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Merica",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Ayam",
+          "quantity": 1200,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Beras",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Mentega",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kacang Pinus",
+          "quantity": 120,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Lelehkan mentega, tumis daging cincang sampai kecokelatan dan kering.",
+        "Masukkan allspice, kayu manis, garam, dan merica, aduk sampai harum.",
+        "Tambahkan daging sapi potong dadu, masak sampai berubah warna.",
+        "Tuang air secukupnya, tutup, dan masak api kecil sampai daging empuk.",
+        "Sajikan di atas nasi putih hangat dengan taburan kacang goreng."
+      ]
+    },
+    {
+      "mealdbId": "52887",
+      "judul": "Nasi Ikan Asap Kedgeree",
+      "kategori": "Nasi",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Daun Salam",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Susu",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Parsley",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bubuk Kari",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Panaskan minyak, tumis bawang merah 5 menit sampai lembut tanpa berubah warna.",
+        "Masukkan bubuk kari dan daun salam, tumis 3 menit sampai harum kecokelatan.",
+        "Masukkan beras, aduk rata, tambahkan 600 ml air, didihkan, lalu tutup dan masak 10 menit.",
+        "Angkat dan biarkan tetap tertutup 10–15 menit supaya nasi matang sempurna.",
+        "Sementara itu, rebus ikan dengan susu dan daun salam 10 menit sampai dagingnya mudah disuir, lalu suir-suir.",
+        "Rebus telur 5 menit, dinginkan, kupas, dan potong jadi empat.",
+        "Campur ikan, telur, parsley, ketumbar, dan nasi, aduk perlahan, sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "53220",
+      "judul": "Nasi Kabsa Ayam Sayur",
+      "kategori": "Nasi",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Ayam",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Paprika Hijau",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jamur",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jagung Manis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Wortel",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kismis",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kunyit",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis ayam dengan minyak sampai kecokelatan, tambahkan kaldu bubuk dan air, masak 30 menit sampai ayam empuk.",
+        "Di panci lain, tumis wortel, paprika, jamur, dan jagung manis sampai layu.",
+        "Masukkan beras, kismis, dan kunyit ke sayuran, aduk rata.",
+        "Tuang 2,5 gelas air, masak dengan api kecil sampai nasi matang dan air terserap.",
+        "Tata ayam di atas nasi, lalu panggang sebentar di oven supaya harum.",
+        "Sajikan hangat dengan sambal tomat."
+      ]
+    },
+    {
+      "mealdbId": "53357",
+      "judul": "Nasi Kacang Merah Santan",
+      "kategori": "Nasi",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Beras",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 380,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kacang Merah",
+          "quantity": 450,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Garam",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 0.25,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Thyme",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Habanero",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Masukkan beras, santan, kacang merah, air, garam, allspice, dan merica ke panci besar, aduk rata.",
+        "Letakkan daun bawang, thyme, dan cabai habanero utuh di atasnya.",
+        "Didihkan, lalu kecilkan api, tutup, dan masak 18 menit.",
+        "Angkat dari api dan biarkan tetap tertutup 5 menit lagi.",
+        "Buka tutup, buang daun bawang, cabai, dan thyme, lalu aduk nasi dengan garpu sampai ringan.",
+        "Sajikan dengan ayam goreng atau ikan."
+      ]
+    },
+    {
+      "mealdbId": "53400",
+      "judul": "Nasi Kambing Mastawa",
+      "kategori": "Nasi",
+      "prepTimeMins": 52,
+      "ingredients": [
+        {
+          "name": "Daging Kambing",
+          "quantity": 700,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kunyit",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Beras",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Yogurt",
+          "quantity": 500,
+          "unit": "pcs",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 4,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kacang Arab",
+          "quantity": 1,
+          "unit": "bungkus",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Masak potongan daging kambing dengan bawang merah dan kunyit, tuang air secukupnya, rebus sampai daging sangat empuk.",
+        "Potong kulit jeruk jadi koretan tipis, buang bagian putih, rendam di air.",
+        "Setelah daging empuk, angkat, suir-suir daging dari tulang, lalu kembalikan ke panci.",
+        "Bilas beras, masukkan ke panci dengan garam secukupnya. Kuahnya harus menutupi nasi sekitar 2 cm, tambah air bila perlu.",
+        "Didihkan, kecilkan api, masak tanpa tutup sambil sesekali diaduk sampai nasi al dente dan kuah terserap.",
+        "Masukkan yogurt, aduk perlahan; tumis bawang putih dengan minyak dan tuang ke masakan bersama lada, kacang arab, dan garam.",
+        "Tutup panci dengan kain bersih di bawah tutupnya, masak api kecil 30 menit supaya bumbu meresap.",
+        "Sajikan hangat dengan roti naan."
+      ]
+    },
+    {
+      "mealdbId": "53051",
+      "judul": "Nasi Lemak",
+      "kategori": "Nasi",
+      "prepTimeMins": 40,
+      "ingredients": [
+        {
+          "name": "Santan",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Jahe Halus",
+          "quantity": 0.25,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Salam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Beras",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Timun",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kacang Tanah",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 3,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bubuk Cabai",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Pasta Asam Jawa",
+          "quantity": 80,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Masak beras dengan santan, air, pasta jahe, jahe, garam, dan daun salam sampai matang dan gurih.",
+        "Rebus telur 10–12 menit, dinginkan, kupas, lalu belah dua; iris mentimun.",
+        "Goreng kacang tanah sampai kuning, angkat dan tiriskan.",
+        "Tumis bawang merah, bawang putih, dan cabai sampai harum, masukkan pasta cabai dan masak 10 menit sambil diaduk, tambahkan sedikit air bila terlalu kering.",
+        "Masukkan gula, garam, dan air asam jawa, masak sampai sambal mengental sekitar 5 menit.",
+        "Sajikan nasi dengan sambal, telur rebus, mentimun, dan kacang goreng."
+      ]
+    },
+    {
+      "mealdbId": "53167",
+      "judul": "Nasi Seafood Satu Panci",
+      "kategori": "Nasi",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Minyak Zaitun",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Prei",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Chorizo",
+          "quantity": 110,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kunyit",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Beras",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Ikan",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kacang Polong",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis bawang prei dengan minyak zaitun sampai lembut.",
+        "Masukkan kunyit dan beras, aduk sampai beras terbalut bumbu.",
+        "Tuang kaldu ikan, didihkan, lalu kecilkan api dan masak tertutup sampai nasi matang.",
+        "Letakkan cumi, udang, dan kerang di atas nasi, tutup lagi, dan masak sampai seafood matang.",
+        "Sajikan dengan potongan lemon."
+      ]
+    },
+    {
+      "mealdbId": "53184",
+      "judul": "Nasi Udang Satu Panci",
+      "kategori": "Nasi",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Paprika Hijau",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Chorizo",
+          "quantity": 50,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 2,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Minyak Zaitun",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Beras Basmati",
+          "quantity": 250,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tomat Kaleng",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Udang",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis bawang merah dan paprika dengan minyak sampai layu.",
+        "Masukkan tomat, masak sampai lembut.",
+        "Tambahkan beras, aduk sampai terbalur bumbu.",
+        "Tuang kaldu seafood, didihkan, lalu kecilkan api, tutup, masak 15 menit.",
+        "Letakkan udang di atas nasi, tutup lagi, masak 5 menit sampai udang matang.",
+        "Sajikan dengan jeruk nipis."
+      ]
+    },
+    {
+      "mealdbId": "53252",
+      "judul": "Nasi Vermisili",
+      "kategori": "Nasi",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Beras",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Mentega",
+          "quantity": 30,
+          "unit": "pcs",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Ayam",
+          "quantity": 600,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Panaskan mentega, tumis vermisili sampai kuning keemasan.",
+        "Masukkan beras yang sudah dibilas, aduk sampai tercampur rata.",
+        "Tuang kaldu ayam panas, bumbui garam, didihkan.",
+        "Kecilkan api, tutup, dan masak 15–20 menit sampai air terserap dan nasi matang.",
+        "Biarkan tertutup 5 menit, lalu aduk perlahan dengan garpu dan sajikan."
+      ]
+    },
+    {
+      "mealdbId": "53083",
+      "judul": "Pilaf Daging Kambing",
+      "kategori": "Nasi",
+      "prepTimeMins": 40,
+      "ingredients": [
+        {
+          "name": "Daging Kambing",
+          "quantity": 50,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air Lemon",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Mentega",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daging Kambing",
+          "quantity": 450,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 2,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kaldu Sayur",
+          "quantity": 600,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Beras",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Saffron",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Parsley",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rendam kismis dan buah plum dengan air dan air lemon minimal 1 jam, tiriskan lalu cincang kasar.",
+        "Lelehkan mentega, tumis bawang merah 5 menit, lalu masukkan daging kambing dan bawang putih, goreng 5 menit sampai kecokelatan.",
+        "Tuang dua pertiga kaldu, didihkan, kecilkan api, tutup, dan masak 1 jam sampai daging empuk.",
+        "Masukkan sisa kaldu dan beras basmati yang sudah dibilas, taburi saffron.",
+        "Tutup dan masak 15 menit sampai nasi matang.",
+        "Masukkan kismis, buah plum, garam, dan merica, aduk sebentar sampai panas merata.",
+        "Sajikan di piring hangat dengan taburan parsley."
+      ]
+    },
+    {
+      "mealdbId": "53053",
+      "judul": "Rendang Daging",
+      "kategori": "Kari",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Daging Sapi",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 5,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kayu Manis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cengkeh",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bunga Lawang",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kapulaga",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan Kental",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Pasta Asam Jawa",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 6,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Tumis bumbu halus dengan api sedang sampai berubah warna dan berminyak.",
+        "Masukkan potongan daging, aduk sampai berubah warna.",
+        "Tuang santan, masak dengan api kecil sambil sesekali diaduk.",
+        "Masak 1,5–2 jam sampai kuah menyusut, berminyak, dan danging empuk.",
+        "Koreksi rasa dengan garam dan gula aren, sajikan dengan ketupat atau nasi."
+      ]
+    },
+    {
+      "mealdbId": "52823",
+      "judul": "Risotto Salmon Udang",
+      "kategori": "Nasi",
+      "prepTimeMins": 52,
+      "ingredients": [
+        {
+          "name": "Mentega",
+          "quantity": 50,
+          "unit": "pcs",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Beras",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Anggur Putih",
+          "quantity": 125,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Sayur",
+          "quantity": 1,
+          "unit": "liter",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Lemon",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Udang",
+          "quantity": 240,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Ikan Salmon",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Keju Parmesan",
+          "quantity": 50,
+          "unit": "pcs",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis bawang merah dengan mentega sampai lembut.",
+        "Masukkan beras, aduk sampai beras tampak berkilau dan sedikit bening.",
+        "Tuang anggur putih, aduk sampai menguap.",
+        "Tambahkan kaldu sayur sedikit demi sedikit sambil terus diaduk sampai nasi matang dan krim, sekitar 20 menit.",
+        "Masukkan ikan salmon dan udang, masak sampai keduanya matang.",
+        "Sajikan dengan perasan lemon dan taburan parsley."
+      ]
+    },
+    {
+      "mealdbId": "53244",
+      "judul": "Salad Mi Udang Shallots Crispy",
+      "kategori": "Mi",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Mi Beras",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Udang",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Timun",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Mint",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 1,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tepung Terigu",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus mi, bilas dingin, tiriskan, campur dengan sedikit minyak wijen.",
+        "Tumis irisan daun bawang dengan minyak sampai kering dan renyah, angkat.",
+        "Aduk mi dengan udang rebus, mentimun, dan tauge.",
+        "Bumbui dengan kecap ikan, kecap asin, gula, dan air lemon.",
+        "Taburi daun bawang crispy dan sajikan."
+      ]
+    },
+    {
+      "mealdbId": "53239",
+      "judul": "Salad Udang Bang Bang",
+      "kategori": "Seafood",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Mi Beras",
+          "quantity": 140,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Selai Kacang",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 4,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Saus Cabai Manis",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Timun",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Tauge",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Udang",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus mi sesuai petunjuk, bilas dengan air dingin, tiriskan.",
+        "Lelehan selai kacang dengan santan, saus cabai manis, dan daun bawang, tambahkan air sampai encer.",
+        "Campur mi, mentimun, dan tauge dalam mangkuk saji.",
+        "Tata udang rebus di atasnya, siram dengan saus kacang.",
+        "Taburi daun bawang sisa dan sajikan."
+      ]
+    },
+    {
+      "mealdbId": "53204",
+      "judul": "Sate Kari Ayam Merah",
+      "kategori": "Ayam",
+      "prepTimeMins": 16,
+      "ingredients": [
+        {
+          "name": "Dada Ayam",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Pasta Kari Merah",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Campur pasta kari merah dengan santan, bawang putih, dan cabai jadi bumbu.",
+        "Marinasi potongan ayam dengan bumbu minimal 1 jam.",
+        "Tusuk ayam dengan tusuk sate.",
+        "Bakar di bara atau wajan grill sambil diolesi sisa bumbu sampai matang.",
+        "Sajikan dengan saus kacang dan acar mentimun."
+      ]
+    },
+    {
+      "mealdbId": "53045",
+      "judul": "Semur Ikan Portugis",
+      "kategori": "Seafood",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Bawang Merah",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "ikat",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 3,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Anggur Putih",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Saffron",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Salam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tomat",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Ikan Cod",
+          "quantity": 600,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cumi-cumi",
+          "quantity": 300,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kerang",
+          "quantity": 500,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kerang",
+          "quantity": 500,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Roti Baguette",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Tumis bawang merah, bawang putih, dan paprika dengan minyak zaitun sampai layu.",
+        "Masukkan tomat, masak sampai hancur.",
+        "Letakkan potongan ikan putih dan kentang di atas tumisan.",
+        "Tuang kaldu ikan sampai barang-barang terendam, kecilkan api.",
+        "Masak tertutup 20 menit sampai ikan matang dan kuah agak kental.",
+        "Taburi parsley dan sajikan dengan roti."
+      ]
+    },
+    {
+      "mealdbId": "53058",
+      "judul": "Semur Kacang Krotia",
+      "kategori": "Sayur",
+      "prepTimeMins": 16,
+      "ingredients": [
+        {
+          "name": "Minyak Goreng",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tomat",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 2,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Parsley",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Chorizo",
+          "quantity": 0.5,
+          "unit": "kg",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rendam kacang putih semalaman, rebus sampai setengah empuk.",
+        "Tumis bawang merah, bawang putih, dan merica sampai harum.",
+        "Masukkan kacang dan kentang, tuang air atau kaldu.",
+        "Masak api kecil sampai kuah agak mengental dan bumbu meresap.",
+        "Taburi parsley dan sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "52954",
+      "judul": "Sup Asam Pedas",
+      "kategori": "Sup",
+      "prepTimeMins": 52,
+      "ingredients": [
+        {
+          "name": "Jamur",
+          "quantity": 80,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tahu",
+          "quantity": 160,
+          "unit": "ml",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daging Babi",
+          "quantity": 120,
+          "unit": "ml",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Ayam",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Garam",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 0.25,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Wijen",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Merica",
+          "quantity": 0.25,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Saus Pedas",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Cuka",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tepung Maizena",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 60,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Rebus kaldu ayam, masukkan jamur, bambu, dan tahu.",
+        "Tumis jahe dan bawang putih, masukkan ke rebusan.",
+        "Tuang kecap asin, cuka, dan merica, masak sampai kuah berbau tajam.",
+        "Masukkan daging ayam atau seafood, masak sampai matang.",
+        "Encerkan dengan larutan tepung maizena sampai kuah sedikit kental, aduk perlahan.",
+        "Taburi daun bawang dan minyak wijen, sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "53214",
+      "judul": "Sup Ayam Hijau Thailand",
+      "kategori": "Sup",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Minyak Goreng",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Paha Ayam",
+          "quantity": 500,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Pasta Kari Hijau",
+          "quantity": 280,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Ayam",
+          "quantity": 2,
+          "unit": "liter",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Daun Jeruk Purut",
+          "quantity": 5,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 1,
+          "unit": "ikat",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Buncis",
+          "quantity": 280,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Kemangi",
+          "quantity": 1,
+          "unit": "ikat",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis pasta kari hijau dengan sedikit air sampai harum.",
+        "Masukkan suwiran ayam, aduk sampai berubah warna.",
+        "Tuang kaldu ayam, didihkan sambil diaduk.",
+        "Tambahkan jagung manis dan santan, masak api kecil 15 menit.",
+        "Bumbi kecap ikan dan gula aren, koreksi rasa.",
+        "Sajikan hangat dengan daun ketumbar."
+      ]
+    },
+    {
+      "mealdbId": "53078",
+      "judul": "Sup Bit Borscht",
+      "kategori": "Sup",
+      "prepTimeMins": 16,
+      "ingredients": [
+        {
+          "name": "Minyak Zaitun",
+          "quantity": 4,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Ayam Bubuk",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 1440,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Dill",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus bit yang sudah dikupas dan dipotong sampai empuk, sisihkan air rebusannya.",
+        "Tumis bawang merah, wortel, dan seledri sampai setengah layu.",
+        "Masukkan kubis, tuang kaldu atau air rebusan bit, masak sampai sayuran empuk.",
+        "Tambahkan bit dan tomat, bumbui garam, merica, dan sedikit cuka.",
+        "Masak 10 menit lagi, sajikan hangat dengan sendok sour cream."
+      ]
+    },
+    {
+      "mealdbId": "53079",
+      "judul": "Sup Ikan Ukha",
+      "kategori": "Sup",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Minyak Zaitun",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Wortel",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kaldu Ikan",
+          "quantity": 720,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air",
+          "quantity": 720,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Salam",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Ikan Cod",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Ikan Salmon",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus kepala dan tulang ikan dengan wortel, bawang, dan daun salam sampai kaldu keluar, saring.",
+        "Masukkan potongan ikan ke kaldu, masak api kecil sampai ikan matang jangan sampai hancur.",
+        "Tambahkan kentang, masak sampai empuk.",
+        "Bumbui garam, merica, dan sedikit jus lemon.",
+        "Taburi daun bawang dan sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "53532",
+      "judul": "Sup Jagung Krim",
+      "kategori": "Sup",
+      "prepTimeMins": 40,
+      "ingredients": [
+        {
+          "name": "Air",
+          "quantity": 1440,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Ayam Bubuk",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 2,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Garam",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Ketumbar",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 120,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 120,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Krim",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Tumis bawang putih dengan mentega sampai harum.",
+        "Masukkan jagung manis, aduk 2 menit.",
+        "Tuang kaldu ayam, masak sampai jagung empuk sekitar 15 menit.",
+        "Blender sup sampai halus, lalu tuang kembali ke panci.",
+        "Tambahkan krim, aduk rata, jangan didihkan lagi, lalu sajikan."
+      ]
+    },
+    {
+      "mealdbId": "52941",
+      "judul": "Sup Kacang Merah",
+      "kategori": "Sup",
+      "prepTimeMins": 58,
+      "ingredients": [
+        {
+          "name": "Kacang Merah",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Wortel",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Thyme",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Merica",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Paprika",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bubuk Allspice",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daging Sapi",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tepung Terigu",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 60,
+          "unit": "ml",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Santan",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Rendam kacang merah semalaman, rebus sampai setengah empuk, buang airnya.",
+        "Tumis bawang merah dan bawang putih dengan mentega sampai harum.",
+        "Masukkan kentang, wortel, dan kacang, tuang air atau kaldu.",
+        "Masak api kecil sampai semua bahan empuk.",
+        "Bumbui garam, merica, dan thyme, koreksi rasa.",
+        "Sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "53077",
+      "judul": "Sup Kubis Shchi",
+      "kategori": "Sup",
+      "prepTimeMins": 52,
+      "ingredients": [
+        {
+          "name": "Mentega",
+          "quantity": 3,
+          "unit": "sdm",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kubis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Wortel",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Seledri",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Salam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Kaldu Sayur",
+          "quantity": 1920,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kentang",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tomat",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Sour Cream",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "DAIRY_PROCESSED",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Dill",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Rebus daging sapi kaldu dengan bawang dan garam sampai kaldu keluar.",
+        "Masukkan potongan daging, masak sampai empuk.",
+        "Tambahkan kubis iris halus, wortel, dan tomat, masak sampai sayuran empuk.",
+        "Bumbui dengan merica dan daun salam, koreksi rasa.",
+        "Sajikan hangat dengan roti hitam."
+      ]
+    },
+    {
+      "mealdbId": "53210",
+      "judul": "Sup Labu Thailand",
+      "kategori": "Sup",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Labu Kuning",
+          "quantity": 1.5,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 4,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Serai",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Pasta Kari Merah",
+          "quantity": 4,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Sayur",
+          "quantity": 800,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air Jeruk Nipis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Kukus atau rebus labu sampai empuk, haluskan.",
+        "Panaskan santan dengan pasta kari merah atau bumbu merah halus sampai harum.",
+        "Masukkan labu halus, aduk rata, tambahkan kaldu sayur sampai kekentalan pas.",
+        "Bumbi kecap ikan dan gula aren, koreksi rasa.",
+        "Sajikan hangat dengan irisan daun bawang."
+      ]
+    },
+    {
+      "mealdbId": "53195",
+      "judul": "Sup Mi Kari Thailand",
+      "kategori": "Sup",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Pasta Kari Hijau",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Sayuran Tumis",
+          "quantity": 220,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Udang",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Santan",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Sayur",
+          "quantity": 225,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 10,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Kemangi",
+          "quantity": 10,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Tanak pasta kari merah dengan santan sampai berminyak dan harum.",
+        "Tuang kaldu ayam, didihkan, masukkan ayam potong dadu.",
+        "Masak sampai ayam matang dan kuah agak kental.",
+        "Rebus mi sampai setengah matang, bagi dalam mangkuk.",
+        "Siram kuah kari dan ayam ke atas mi.",
+        "Sajikan dengan tauge, daun bawang, dan jeruk nipis."
+      ]
+    },
+    {
+      "mealdbId": "53208",
+      "judul": "Sup Sayur Santan",
+      "kategori": "Sup",
+      "prepTimeMins": 22,
+      "ingredients": [
+        {
+          "name": "Pasta Kari Merah",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kaldu Sayur",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Santan",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Mi Telur",
+          "quantity": 175,
+          "unit": "pcs",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Wortel",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Tauge",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Tomat",
+          "quantity": 6,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Jeruk Nipis",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis bawang merah dan bawang putih sampai harum.",
+        "Masukkan pasta kari dan serai, tumis sebentar.",
+        "Tuang santan dan kaldu sayur, didihkan.",
+        "Tambahkan jagung manis, labu, dan tauge, masak sampai sayuran empuk.",
+        "Bumbi kecap ikan dan air jeruk nipis.",
+        "Sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "52947",
+      "judul": "Tahu Ma Po",
+      "kategori": "Tahu",
+      "prepTimeMins": 64,
+      "ingredients": [
+        {
+          "name": "Tahu",
+          "quantity": 450,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daging Cincang",
+          "quantity": 100,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Wijen",
+          "quantity": 0.5,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Pasta Kacang Kedelai",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica Sichuan",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Minyak Zaitun",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 2,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Air",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "OTHER",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tepung Maizena",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Tumis bawang putih dan jahe sampai harum.",
+        "Masukkan daging cincang, masak sampai kecokelatan.",
+        "Tambahkan pasta cabai, kecap asin, dan kaldu, didihkan.",
+        "Masukkan tahu potong dadu, masak api kecil 10 menit sampai tahu menyerap rasa.",
+        "Encerkan dengan larutan tepung maizena sampai kuah kental.",
+        "Taburi daun bawang dan sajikan dengan nasi."
+      ]
+    },
+    {
+      "mealdbId": "53074",
+      "judul": "Terong Bakar Santan",
+      "kategori": "Sayur",
+      "prepTimeMins": 34,
+      "ingredients": [
+        {
+          "name": "Terong",
+          "quantity": 6,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Santan",
+          "quantity": 1,
+          "unit": "bungkus",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air Lemon",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Kering",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 4,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        }
+      ],
+      "langkah": [
+        "Panggang terong sampai kulit gosong dan daging empuk, kupas lalu haluskan.",
+        "Panaskan santan dengan bawang putih dan cabai, aduk terus jangan sampai pecah.",
+        "Masukkan terong, aduk sampai tercampur dan kuah agak kental.",
+        "Bumbi garam dan sedikit air asam jawa, koreksi rasa.",
+        "Taburi daun bawang dan sajikan dengan nasi."
+      ]
+    },
+    {
+      "mealdbId": "53072",
+      "judul": "Terong Crispy",
+      "kategori": "Sayur",
+      "prepTimeMins": 40,
+      "ingredients": [
+        {
+          "name": "Terong",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Tepung Roti",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Garam",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Potong terong jadi batuan tipis, taburi garam, diamkan 10 menit lalu lap kering.",
+        "Balur terong dengan campuran tepung beras dan sedikit bubuk cabai.",
+        "Panaskan minyak secukupnya, goreng terong sampai kuning kecokelatan dan renyah.",
+        "Angkat, tiriskan, dan sajikan dengan sambal atau saus asam manis."
+      ]
+    },
+    {
+      "mealdbId": "53194",
+      "judul": "Tom Yum Udang",
+      "kategori": "Sup",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Bawang Merah",
+          "quantity": 200,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Tomat",
+          "quantity": 150,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 20,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Lengkuas",
+          "quantity": 15,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Serai",
+          "quantity": 2,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Udang",
+          "quantity": 250,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kaldu Ayam Bubuk",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Ikan",
+          "quantity": 25,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Air Jeruk Nipis",
+          "quantity": 25,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Santan",
+          "quantity": 70,
+          "unit": "ml",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Ketumbar",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Didihkan kaldu dengan serai, daun jeruk purut, dan galangal.",
+        "Masukkan jamur dan tomat, masak 3 menit.",
+        "Masukkan udang, masak sampai berubah warna jangan terlalu lama.",
+        "Bumbi dengan air jeruk nipis, kecap ikan, dan cabai sesuai selera.",
+        "Koreksi rasa dan sajikan hangat."
+      ]
+    },
+    {
+      "mealdbId": "53372",
+      "judul": "Tumis Tomat Telur",
+      "kategori": "Telur",
+      "prepTimeMins": 64,
+      "ingredients": [
+        {
+          "name": "Tomat",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 5,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Minyak Wijen",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Merica",
+          "quantity": 0.5,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Garam",
+          "quantity": 0.25,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Beras Pandan",
+          "quantity": 480,
+          "unit": "ml",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Kocor telur dengan sedikit garam.",
+        "Panaskan minyak, tuang telur, masak orak-arik sampai setengah matang, angkat.",
+        "Di wajan yang sama, tumis tomat sampai lembut dan keluar airnya.",
+        "Masukkan kembali telur, aduk cepat dengan api besar 1–2 menit.",
+        "Taburi daun bawang dan sajikan dengan nasi."
+      ]
+    },
+    {
+      "mealdbId": "52953",
+      "judul": "Udang Chow Fun",
+      "kategori": "Seafood",
+      "prepTimeMins": 82,
+      "ingredients": [
+        {
+          "name": "Udang",
+          "quantity": 8,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Telur Ayam",
+          "quantity": 0.5,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Merica",
+          "quantity": 1,
+          "unit": "gram",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Wijen",
+          "quantity": 2,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tepung Maizena",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 4,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Merah",
+          "quantity": 120,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Tauge",
+          "quantity": 240,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Daun Bawang",
+          "quantity": 120,
+          "unit": "ml",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Saus Tiram",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 0.5,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cuka",
+          "quantity": 0.5,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        }
+      ],
+      "langkah": [
+        "Rendam mi lebar sebentar, lalu pisahkan lembaran-lembarannya.",
+        "Panaskan wajan sampai berasap, tumis bawang putih dan udang dengan api besar.",
+        "Masukkan kecap asin dan tauge, aduk cepat.",
+        "Masukkan mi, aduk kuat agar mi gosong sedikit di beberapa sisi.",
+        "Sajikan segera selagi panas."
+      ]
+    },
+    {
+      "mealdbId": "52946",
+      "judul": "Udang Kung Po",
+      "kategori": "Seafood",
+      "prepTimeMins": 28,
+      "ingredients": [
+        {
+          "name": "Udang",
+          "quantity": 400,
+          "unit": "pcs",
+          "category": "PROTEIN",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Kecap Asin",
+          "quantity": 2,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tomat Puree",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Tepung Jagung",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "CARBOHYDRATE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Gula Pasir",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Minyak Goreng",
+          "quantity": 1,
+          "unit": "sdt",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "ml"
+        },
+        {
+          "name": "Kacang Tanah",
+          "quantity": 85,
+          "unit": "pcs",
+          "category": "OTHER",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Cabai Merah",
+          "quantity": 3,
+          "unit": "pcs",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Gula Merah",
+          "quantity": 1,
+          "unit": "sdm",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        },
+        {
+          "name": "Bawang Putih",
+          "quantity": 6,
+          "unit": "siung",
+          "category": "VEGETABLE_FRUIT",
+          "baseUnit": "pcs"
+        },
+        {
+          "name": "Jahe",
+          "quantity": 1,
+          "unit": "pcs",
+          "category": "SPICE_SAUCE",
+          "baseUnit": "gram"
+        }
+      ],
+      "langkah": [
+        "Campur kecap asin, sake, cuka, gula, dan tepung maizena jadi saus.",
+        "Tumis cabai kering dan bawang putih sampai harum.",
+        "Masukkan udang, masak api besar sampai berubah warna.",
+        "Tuang saus, aduk sampai mengental dan melapisi udang.",
+        "Taburi kacang tanah dan daun bawang, sajikan hangat."
+      ]
+    }
+  ]
+}

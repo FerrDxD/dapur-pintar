@@ -2,6 +2,24 @@ import { eq } from "drizzle-orm";
 import { getDb, closeDb } from "./index";
 import { ingredientsMaster, recipeIngredients, recipes } from "./schema";
 import type { PantryCategory, RecipeDifficulty, Unit } from "@dapur-pintar/shared";
+import importedData from "./seed/recipes-import.json";
+
+type ImportedRecipe = {
+  mealdbId: string;
+  judul: string;
+  kategori: string;
+  prepTimeMins: number;
+  ingredients: Array<{
+    name: string;
+    quantity: number;
+    unit: Unit;
+    category: PantryCategory;
+    baseUnit: "gram" | "ml" | "pcs" | "ikat";
+  }>;
+  langkah: string[];
+};
+
+const imported = importedData as unknown as { count: number; recipes: ImportedRecipe[] };
 
 type SeedIngredient = {
   name: string;
@@ -150,7 +168,7 @@ export async function seed(): Promise<void> {
   const db = getDb();
 
   await db.transaction(async (tx) => {
-    for (const ingredient of INGREDIENTS) {
+    for (const ingredient of [...INGREDIENTS, ...EXTRA_INGREDIENTS]) {
       await tx
         .insert(ingredientsMaster)
         .values(ingredient)
@@ -197,9 +215,79 @@ export async function seed(): Promise<void> {
         });
       }
     }
+
+    await seedImportedRecipes(tx, idByName);
   });
 
-  console.log(`Seed selesai: ${INGREDIENTS.length} bahan, ${RECIPES.length} resep.`);
+  console.log(
+    `Seed selesai: ${INGREDIENTS.length} bahan manual + ${EXTRA_INGREDIENTS.length} bahan impor, ${RECIPES.length} resep manual + ${imported.count} resep impor.`,
+  );
+}
+
+/** Ingredient master rows the imported recipes need beyond the manual list. */
+const EXTRA_INGREDIENTS = collectImportedIngredients();
+
+function collectImportedIngredients(): Array<{
+  name: string;
+  category: PantryCategory;
+  baseUnit: "gram" | "ml" | "pcs";
+}> {
+  const byName = new Map<string, { name: string; category: PantryCategory; baseUnit: "gram" | "ml" | "pcs" }>();
+  for (const recipe of imported.recipes) {
+    for (const ingredient of recipe.ingredients) {
+      byName.set(ingredient.name, {
+        name: ingredient.name,
+        category: ingredient.category as PantryCategory,
+        baseUnit: ingredient.baseUnit as "gram" | "ml" | "pcs",
+      });
+    }
+  }
+  return Array.from(byName.values()).sort((a, b) => a.name.localeCompare(b.name));
+}
+
+/**
+ * Inserts the curated imported recipes (TheMealDB data + Indonesian copy)
+ * alongside the hand-written ones. Idempotent: keyed by recipe title.
+ */
+async function seedImportedRecipes(
+  tx: Parameters<Parameters<ReturnType<typeof getDb>["transaction"]>[0]>[0],
+  idByNameByName: Map<string, string>,
+): Promise<void> {
+  for (const recipe of imported.recipes) {
+    const [existing] = await tx
+      .select({ id: recipes.id })
+      .from(recipes)
+      .where(eq(recipes.title, recipe.judul));
+    if (existing) {
+      continue;
+    }
+    const [inserted] = await tx
+      .insert(recipes)
+      .values({
+        title: recipe.judul,
+        category: recipe.kategori,
+        prepTimeMins: recipe.prepTimeMins,
+        difficulty: "MEDIUM",
+        steps: recipe.langkah,
+      })
+      .returning({ id: recipes.id });
+    if (!inserted) {
+      throw new Error(`Gagal menyimpan resep impor ${recipe.judul}`);
+    }
+    for (const ingredient of recipe.ingredients) {
+      const ingredientId = idByNameByName.get(ingredient.name);
+      if (!ingredientId) {
+        throw new Error(`Bahan impor ${ingredient.name} tidak ditemukan di master`);
+      }
+      await tx.insert(recipeIngredients).values({
+        recipeId: inserted.id,
+        ingredientId,
+        requiredQty: Number(ingredient.quantity).toFixed(2),
+        unit: ingredient.unit,
+        isOptional: false,
+      });
+    }
+  }
 }
 
 if (import.meta.main) {

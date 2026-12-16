@@ -1,0 +1,164 @@
+[
+  {
+    "mealdbId": "52937",
+    "judul": "Ayam Jerk dengan Nasi Kacang",
+    "kategori": "Ayam",
+    "langkah": [
+      "Haluskan bawang merah, bawang putih, cabai habanero, thyme, dan semua bubuk rempah jadi pasta jerk.",
+      "Lumuri ayam dengan pasta, diamkan di kulkas minimal 2 jam atau semalaman.",
+      "Panggang ayam 180 derajat celsius sampai matang dan sedikit gosong, sekitar 45 menit.",
+      "Masak beras dengan santan, air, kacang merah, daun bawang, thyme, dan garam sampai matang.",
+      "Sajikan ayam jerk di atas nasi kacang dengan sisa kuahnya."
+    ]
+  },
+  {
+    "mealdbId": "52821",
+    "judul": "Laksa Udang",
+    "kategori": "Mi",
+    "langkah": [
+      "Rebus mi lebar, bilas dingin, sisihkan.",
+      "Tumis pasta laksa dengan santan sampai harum.",
+      "Tuang kaldu ayam, masak sampai mendidih dan bumbu meresap.",
+      "Masukkan udang, masak sampai matang, jangan terlalu lama.",
+      "Tata mi dalam mangkuk, siram kuah laksa dan udang di atasnya.",
+      "Taburi tauge, daun ketumbar, dan potongan jeruk nipis."
+    ]
+  },
+  {
+    "mealdbId": "53192",
+    "judul": "Kari Panang Ayam",
+    "kategori": "Kari",
+    "langkah": [
+      "Didihkan santan kental dengan pasta kari panang sambil terus diaduk sampai berminyak.",
+      "Masukkan potongan ayam, masak api kecil sampai ayam matang dan empuk.",
+      "Tambahkan kacang tanah, gula aren, dan kecap ikan, aduk sampai kuah mengental.",
+      "Masukkan daun jeruk purut, masak 2 menit lagi.",
+      "Sajikan dengan nasi putih hangat."
+    ]
+  },
+  {
+    "mealdbId": "53204",
+    "judul": "Sate Kari Ayam Merah",
+    "kategori": "Ayam",
+    "langkah": [
+      "Campur pasta kari merah dengan santan, bawang putih, dan cabai jadi bumbu.",
+      "Marinasi potongan ayam dengan bumbu minimal 1 jam.",
+      "Tusuk ayam dengan tusuk sate.",
+      "Bakar di bara atau wajan grill sambil diolesi sisa bumbu sampai matang.",
+      "Sajikan dengan saus kacang dan acar mentimun."
+    ]
+  },
+  {
+    "mealdbId": "53498",
+    "judul": "Kari Merah Kamboja",
+    "kategori": "Kari",
+    "langkah": [
+      "Tumis pasta kari merah dengan bawang merah sampai harum.",
+      "Masukkan daging dan santan, aduk perlahan.",
+      "Tambahkan kentang, wortel, dan kacang panjang.",
+      "Masak api kecil sampai daging empuk dan kuah berminyak sekitar 40 menit.",
+      "Bumbi kecap ikan dan gula aren, koreksi rasa.",
+      "Sajikan dengan nasi hangat."
+    ]
+  },
+  {
+    "mealdbId": "53208",
+    "judul": "Sup Sayur Santan",
+    "kategori": "Sup",
+    "langkah": [
+      "Tumis bawang merah dan bawang putih sampai harum.",
+      "Masukkan pasta kari dan serai, tumis sebentar.",
+      "Tuang santan dan kaldu sayur, didihkan.",
+      "Tambahkan jagung manis, labu, dan tauge, masak sampai sayuran empuk.",
+      "Bumbi kecap ikan dan air jeruk nipis.",
+      "Sajikan hangat."
+    ]
+  },
+  {
+    "mealdbId": "53195",
+    "judul": "Sup Mi Kari Thailand",
+    "kategori": "Sup",
+    "langkah": [
+      "Tanak pasta kari merah dengan santan sampai berminyak dan harum.",
+      "Tuang kaldu ayam, didihkan, masukkan ayam potong dadu.",
+      "Masak sampai ayam matang dan kuah agak kental.",
+      "Rebus mi sampai setengah matang, bagi dalam mangkuk.",
+      "Siram kuah kari dan ayam ke atas mi.",
+      "Sajikan dengan tauge, daun bawang, dan jeruk nipis."
+    ]
+  },
+  {
+    "mealdbId": "53214",
+    "judul": "Sup Ayam Hijau Thailand",
+    "kategori": "Sup",
+    "langkah": [
+      "Tumis pasta kari hijau dengan sedikit air sampai harum.",
+      "Masukkan suwiran ayam, aduk sampai berubah warna.",
+      "Tuang kaldu ayam, didihkan sambil diaduk.",
+      "Tambahkan jagung manis dan santan, masak api kecil 15 menit.",
+      "Bumbi kecap ikan dan gula aren, koreksi rasa.",
+      "Sajikan hangat dengan daun ketumbar."
+    ]
+  },
+  {
+    "mealdbId": "53210",
+    "judul": "Sup Labu Thailand",
+    "kategori": "Sup",
+    "langkah": [
+      "Kukus atau rebus labu sampai empuk, haluskan.",
+      "Panaskan santan dengan pasta kari merah atau bumbu merah halus sampai harum.",
+      "Masukkan labu halus, aduk rata, tambahkan kaldu sayur sampai kekentalan pas.",
+      "Bumbi kecap ikan dan gula aren, koreksi rasa.",
+      "Sajikan hangat dengan irisan daun bawang."
+    ]
+  },
+  {
+    "mealdbId": "53194",
+    "judul": "Tom Yum Udang",
+    "kategori": "Sup",
+    "langkah": [
+      "Didihkan kaldu dengan serai, daun jeruk purut, dan galangal.",
+      "Masukkan jamur dan tomat, masak 3 menit.",
+      "Masukkan udang, masak sampai berubah warna jangan terlalu lama.",
+      "Bumbi dengan air jeruk nipis, kecap ikan, dan cabai sesuai selera.",
+      "Koreksi rasa dan sajikan hangat."
+    ]
+  },
+  {
+    "mealdbId": "53473",
+    "judul": "Bayam Kari",
+    "kategori": "Sayur",
+    "langkah": [
+      "Cuci bayam sampai bersih, potong-potong.",
+      "Tumis bawang merah dan bawang putih sampai harum.",
+      "Masukkan bubuk kari, kunyit, dan cabai, tumis 1 menit sampai wangi.",
+      "Masukkan bayam, aduk cepat sampai layu, tambahkan sedikit air.",
+      "Bumbi garam dan air jeruk nipis, koreksi rasa.",
+      "Sajikan hangat dengan nasi."
+    ]
+  },
+  {
+    "mealdbId": "52809",
+    "judul": "Ikan Recheado",
+    "kategori": "Seafood",
+    "langkah": [
+      "Haluskan cabai merah, bawang merah, bawang putih, ketumbar, dan jahe jadi bumbu recheado.",
+      "Beri sedikit garam dan air asam jawa, aduk rata.",
+      "Lumuri ikan dengan bumbu, diamkan 30 menit.",
+      "Panaskan minyak, goreng atau panggang ikan sampai matang dan sedikit gosong.",
+      "Sajikan dengan nasi putih dan sambal."
+    ]
+  },
+  {
+    "mealdbId": "53053",
+    "judul": "Rendang Daging",
+    "kategori": "Kari",
+    "langkah": [
+      "Tumis bumbu halus dengan api sedang sampai berubah warna dan berminyak.",
+      "Masukkan potongan daging, aduk sampai berubah warna.",
+      "Tuang santan, masak dengan api kecil sambil sesekali diaduk.",
+      "Masak 1,5–2 jam sampai kuah menyusut, berminyak, dan danging empuk.",
+      "Koreksi rasa dengan garam dan gula aren, sajikan dengan ketupat atau nasi."
+    ]
+  }
+]
