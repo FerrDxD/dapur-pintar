@@ -13,7 +13,7 @@ colors:
   accent: "#047857"
   accent-hover: "#065f46"
   accent-soft: "#e6f1ea"
-  stamp-low: "#b45309"
+  stamp-low: "#a04e08"
   stamp-low-soft: "#fbeedb"
   stamp-exp: "#be123c"
   stamp-exp-soft: "#fbe3e8"
@@ -187,7 +187,7 @@ A warm kraft-paper palette: three paper tones, three ink tones, two rule tones, 
 
 ### Secondary
 
-- **Low-Stock Amber Ink** (#b45309): the "Stok menipis" stamp, the "Hampir Habis" ledger figure and icon, and partial-match (60–99%) chips. Soft wash #fbeedb.
+- **Low-Stock Amber Ink** (#a04e08): the "Stok menipis" stamp, the "Hampir Habis" ledger figure and icon, and partial-match (60–99%) chips. Soft wash #fbeedb.
 - **Expiry Rose Ink** (#be123c): out-of-stock and expiry stamps ("Habis", "Kedaluwarsa", "Segera kedaluwarsa"), error text and error borders, the danger button, missing-ingredient marks, and delete hover. Soft wash #fbe3e8.
 
 ### Neutral
@@ -204,7 +204,7 @@ A warm kraft-paper palette: three paper tones, three ink tones, two rule tones, 
 
 **The One Accent Rule.** Emerald appears on actions only — the primary button, the active tab, the cook-ready mark, focus rings. It never colors a background, a status, or a decoration. Its rarity is what makes the stamp inks read.
 
-**The Stamp Rule.** Status is a rubber-stamp mark, never a filled colored chip. Stamps carry a 1px border in their own ink, a 4px squared cut, and uppercase type; the ink color carries the meaning, the fill stays paper.
+**The Stamp Rule.** Status is a rubber-stamp mark, never a filled colored chip. Stamps carry a 1px border in their own ink, a 4px squared cut, and uppercase type; the ink color carries the meaning, and the fill is a soft wash of that same ink (stamp-low-soft / stamp-exp-soft / accent-soft), never a second hue.
 
 ## Typography
 
@@ -262,7 +262,7 @@ A hybrid system: tonal layering does the resting work (paper ground, raised pape
 - **Stamp press** (`stamp-in`, 90ms ease-out, `scale(0.94)` → `1`, opacity 0.55 → 1): the status stamp re-inks for a beat whenever a card's state changes (adjust, cook, tick). Used only where state changes.
 - **Toast slide** (`toast-in`, 160ms ease-out, `translateY(14px)` → `0`): a stamped note slides onto the sheet from below.
 - **State transitions**: 120ms ease-out on transform, shadow, and border-color for lifts and presses.
-- **Reduced motion**: under `prefers-reduced-motion: reduce` the stamp press, card lifts, and button presses rest completely — no transform, no transition. The toast's slide-in is not yet in that block; any new motion added to the system must be added to it.
+- **Reduced motion**: under `prefers-reduced-motion: reduce` the stamp press, card lifts, button presses AND the toast slide-in rest completely - no transform, no transition, no animation. Any new motion added to the system joins that block.
 
 ### Named Rules
 
@@ -290,7 +290,7 @@ Four variants, one shape: `rounded-xl` (12px), min-height 44px (`min-h-11`), sem
 
 ### Stamp Chips
 
-The state vocabulary: squared cut (4px), 1px border in the chip's own ink, paper-transparent fill, 11px/700 uppercase at 0.06em, 2px/7px padding, `gap-4` with its icon when present. Three inks: **low-stock amber** (#b45309) for "Stok Menipis", **expiry rose** (#be123c) for "Habis" / "Kedaluwarsa" / "Segera Kedaluwarsa", **brand emerald** (#047857) for the 100% "siap masak" match mark. On state change the chip re-inks with the 90ms `stamp-press`. On the auth gate the same stamp form carries the error message — soft wash ground, 40% ink border, centered.
+The state vocabulary: squared cut (4px), 1px border in the chip's own ink, soft wash of its own ink, 11px/700 uppercase at 0.06em, 2px/7px padding, `gap-4` with its icon when present. Three inks: **low-stock amber** (#a04e08) for "Stok Menipis", **expiry rose** (#be123c) for "Habis" / "Kedaluwarsa" / "Segera Kedaluwarsa", **brand emerald** (#047857) for the 100% "siap masak" match mark. On state change the chip re-inks with the 90ms `stamp-press`. On the auth gate the same stamp form carries the error message — soft wash ground, 40% ink border, centered.
 
 ### Tag Cards (PantryItemCard / RecipeMatchCard)
 
@@ -302,7 +302,7 @@ A paper slip: the tag treatment at one step more lift, `max-h-[92dvh]`, bottom-s
 
 ### Toast
 
-A stamped note slid onto the sheet from below (160ms `toast-in`), fixed bottom-center, `max-w-md`, tag shape, `aria-live="polite"`. Message in 14px ink; optional action in bold 12px uppercase accent that hovers to accent-hover (the "Urungkan" undo on delete); a text ✕ close ("Tutup notifikasi"). Stacks with 8px gaps.
+A stamped note slid onto the sheet from below (160ms `toast-in`), fixed bottom-center, `max-w-md`, tag shape, `aria-live="polite"`. Message in 14px ink; optional action in bold 12px uppercase accent that hovers to accent-hover (the "Urungkan" undo on delete); a drawn lucide X at size-4 in ink-3 as the close ("Tutup notifikasi"). Stacks with 8px gaps.
 
 ### Ledger Stat Cell
 

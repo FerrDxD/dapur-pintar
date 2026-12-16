@@ -142,6 +142,15 @@ export function ShoppingPage() {
           <p className="mt-1 max-w-sm text-sm text-ink-2">
             Tambah item manual, atau tarik bahan yang stoknya menipis dari dapur.
           </p>
+          <Button
+            variant="secondary"
+            className="mt-4"
+            onClick={() => sync.mutate()}
+            disabled={sync.isPending}
+          >
+            <RefreshCw className={cn("size-4", sync.isPending && "animate-spin")} aria-hidden="true" />
+            Tarik Stok Menipis
+          </Button>
         </div>
       ) : (
         <div

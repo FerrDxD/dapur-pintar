@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import { useToastStore } from "../../lib/toast";
 import { cn } from "../../lib/utils";
 
@@ -41,9 +42,9 @@ export function Toaster() {
               type="button"
               onClick={() => dismiss(item.id)}
               aria-label="Tutup notifikasi"
-              className="text-ink-3 hover:text-ink"
+              className="lift press flex size-7 items-center justify-center rounded-md text-ink-3 hover:bg-paper-raised hover:text-ink"
             >
-              ✕
+              <X className="size-4" aria-hidden="true" />
             </button>
           </div>
         </div>

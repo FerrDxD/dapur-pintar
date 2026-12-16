@@ -32,7 +32,7 @@ hairline rules, no gradient tiles; one tab rail as an ink ledger rail; the prima
 stamped solid in emerald.
 
 FORM: grounded direction #5 of the parent's seven-candidate list (assigned by the roll).
-seed: none (unavailable).
+seed: 27aacd73bb4d368a (printed by the roll; recorded in `docs/impeccable/questions/roll.json`).
 
 FINISH: "unreviewed and undocumented is unfinished; this build ends with the finish review, the
 verdict, DESIGN.md, and every shipping raster carrying its provenance".
