@@ -26,7 +26,14 @@ const shopping = createRoute({
 
 const routeTree = rootRoute.addChildren([pantry, recipes, shopping]);
 
-export const router = createRouter({ routeTree, defaultPreload: "intent" });
+export const router = createRouter({
+  routeTree,
+  defaultPreload: "intent",
+  // Cross-fade + 8px rise on route change, styled in styles.css. Browsers
+  // without the View Transition API ignore this and fall back to a plain
+  // swap plus the mount fade in `.route-enter`.
+  defaultViewTransition: true,
+});
 
 declare module "@tanstack/react-router" {
   interface Register {

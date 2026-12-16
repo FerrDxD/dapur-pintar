@@ -21,7 +21,9 @@ export function Toaster() {
           key={item.id}
           className={cn(
             "tag pointer-events-auto flex w-full max-w-md items-center justify-between gap-4 px-4 py-3",
-            "animate-[toast-in_160ms_ease-out]",
+            item.leaving
+              ? "anim-toast-exit"
+              : "animate-[toast-in_160ms_ease-out]",
           )}
         >
           <span className="text-sm leading-snug text-ink">{item.message}</span>

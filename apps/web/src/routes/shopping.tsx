@@ -155,7 +155,7 @@ export function ShoppingPage() {
       ) : (
         <div
           ref={scrollRef}
-          className="max-h-[calc(100dvh-19rem)] overflow-y-auto overscroll-contain"
+          className="anim-fade max-h-[calc(100dvh-19rem)] overflow-y-auto overscroll-contain"
           aria-label="Daftar item belanja"
           role="list"
         >

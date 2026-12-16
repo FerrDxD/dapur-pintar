@@ -1,5 +1,6 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { X } from "lucide-react";
+import { usePresence } from "../../hooks/use-presence";
 import { cn } from "../../lib/utils";
 
 type ModalProps = {
@@ -15,10 +16,12 @@ const FOCUSABLE =
 
 /** A paper slip: punched holes along the top edge, ink rule, paper shadow. */
 export function Modal({ open, title, onClose, children, footer }: ModalProps) {
+  // Keeps the slip mounted for its 120ms exit when `open` flips to false.
+  const { mounted, phase } = usePresence(open, 120);
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!open) {
+    if (!mounted) {
       return;
     }
     const previouslyFocused = document.activeElement as HTMLElement | null;
@@ -61,15 +64,18 @@ export function Modal({ open, title, onClose, children, footer }: ModalProps) {
       document.body.style.overflow = "";
       previouslyFocused?.focus();
     };
-  }, [open, onClose]);
+  }, [mounted, onClose]);
 
-  if (!open) {
+  if (!mounted) {
     return null;
   }
 
   return (
     <div
-      className="fixed inset-0 z-40 flex items-end justify-center bg-ink/40 backdrop-blur-[2px] sm:items-center sm:p-4"
+      className={cn(
+        "fixed inset-0 z-40 flex items-end justify-center bg-ink/40 backdrop-blur-[2px] sm:items-center sm:p-4",
+        phase === "enter" ? "anim-fade" : "anim-fade-out",
+      )}
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) {
           onClose();
@@ -81,7 +87,10 @@ export function Modal({ open, title, onClose, children, footer }: ModalProps) {
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="tag relative flex max-h-[92dvh] w-full flex-col rounded-t-2xl pt-6 shadow-[2px_2px_0_rgba(33,29,23,0.05),10px_18px_36px_-14px_rgba(33,29,23,0.35)] sm:max-w-lg sm:rounded-2xl"
+        className={cn(
+          "tag relative flex max-h-[92dvh] w-full flex-col rounded-t-2xl pt-6 shadow-[2px_2px_0_rgba(33,29,23,0.05),10px_18px_36px_-14px_rgba(33,29,23,0.35)] sm:max-w-lg sm:rounded-2xl",
+          phase === "enter" ? "anim-modal-enter" : "anim-modal-exit",
+        )}
       >
         {/* punch holes */}
         <div className="pointer-events-none absolute inset-x-0 top-0 flex justify-center gap-10 pt-2">

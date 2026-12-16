@@ -180,7 +180,14 @@ function AppFrame({
           })}
         </nav>
 
-        {children}
+        {/*
+          Keyed by pathname so the page body remounts on navigation: browsers
+          without the View Transition API get `.route-enter` instead of a
+          snap-swap. Stats and rail stay mounted, so they do not re-animate.
+        */}
+        <div key={pathname} className="route-enter">
+          {children}
+        </div>
       </main>
 
       <Toaster />

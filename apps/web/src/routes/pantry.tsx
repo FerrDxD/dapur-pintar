@@ -1,4 +1,11 @@
-import { useCallback, useDeferredValue, memo, useMemo, useState } from "react";
+import {
+  useCallback,
+  useDeferredValue,
+  memo,
+  useMemo,
+  useState,
+  type CSSProperties,
+} from "react";
 import { PackageOpen, Plus, Search } from "lucide-react";
 import {
   PANTRY_CATEGORIES,
@@ -160,15 +167,20 @@ export function PantryPage() {
         />
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {filtered.map((item) => (
-            <GridItem
+          {filtered.map((item, index) => (
+            <div
               key={item.id}
-              item={item}
-              adjust={adjust}
-              remove={remove}
-              create={create}
-              onEdit={handleEdit}
-            />
+              className="stagger-item"
+              style={{ "--stagger-index": index } as CSSProperties }
+            >
+              <GridItem
+                item={item}
+                adjust={adjust}
+                remove={remove}
+                create={create}
+                onEdit={handleEdit}
+              />
+            </div>
           ))}
         </div>
       )}

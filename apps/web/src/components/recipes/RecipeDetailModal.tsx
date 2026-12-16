@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { CheckCircle2, Loader2, XCircle } from "lucide-react";
 import {
   getAvailableQuantity,
@@ -23,13 +24,20 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
   const cook = useCookRecipe();
   const addMissing = useAddMissingToShopping();
   const { data: pantry = [] } = usePantry();
-  // Steps arrive lazily: only when a card is actually opened.
-  const detail = useRecipeDetail(recipe?.id ?? null);
+  // Keeps the last opened recipe mounted so the modal can play its exit
+  // animation after the card that owned it is gone.
+  const [lastRecipe, setLastRecipe] = useState(recipe);
+  if (recipe && recipe !== lastRecipe) {
+    setLastRecipe(recipe);
+  }
+  const active = recipe ?? lastRecipe;
+  const detail = useRecipeDetail(active?.id ?? null);
 
-  if (!recipe) {
+  if (!active) {
     return null;
   }
 
+  const ready = active.matchPercent === 100;
   const stock: PantryStock[] = pantry.map((item) => ({
     ingredientId: item.ingredientId,
     name: item.name,
@@ -38,18 +46,16 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
   }));
 
   const handleCook = async (allowPartial: boolean) => {
-    const outcome = await cook.mutateAsync({ id: recipe.id, allowPartial });
+    const outcome = await cook.mutateAsync({ id: active.id, allowPartial });
     if (outcome.kind === "cooked") {
       onClose();
     }
   };
 
-  const ready = recipe.matchPercent === 100;
-
   return (
     <Modal
-      open
-      title={recipe.title}
+      open={recipe !== null}
+      title={active.title}
       onClose={onClose}
       footer={
         ready ? (
@@ -65,7 +71,7 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
           <div className="flex flex-col gap-2 sm:flex-row">
             <Button
               className="flex-1"
-              onClick={() => addMissing.mutate(recipe.id)}
+              onClick={() => addMissing.mutate(active.id)}
               disabled={addMissing.isPending}
             >
               Masukkan Bahan Kurang ke Belanja
@@ -87,7 +93,7 @@ export function RecipeDetailModal({ recipe, onClose }: RecipeDetailModalProps) {
         <section aria-label="Bahan dan stok">
           <h3 className="mb-2 text-sm font-bold text-ink">Bahan</h3>
           <ul className="divide-y divide-rule overflow-hidden rounded-xl border border-rule">
-            {recipe.ingredients.map((ingredient) => {
+            {active.ingredients.map((ingredient) => {
               const available = getAvailableQuantity(
                 {
                   ingredientId: ingredient.ingredientId,

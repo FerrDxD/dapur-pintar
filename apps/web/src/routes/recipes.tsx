@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, type CSSProperties } from "react";
 import { ChefHat } from "lucide-react";
 import { Button } from "../components/ui/Button";
 import { RecipeMatchCard } from "../components/recipes/RecipeMatchCard";
@@ -64,12 +64,17 @@ export function RecipesPage() {
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((recipe) => (
-            <RecipeMatchCard
+          {filtered.map((recipe, index) => (
+            <div
               key={recipe.id}
-              recipe={recipe}
-              onOpen={() => setSelectedId(recipe.id)}
-            />
+              className="stagger-item"
+              style={{ "--stagger-index": index } as CSSProperties }
+            >
+              <RecipeMatchCard
+                recipe={recipe}
+                onOpen={() => setSelectedId(recipe.id)}
+              />
+            </div>
           ))}
         </div>
       )}
