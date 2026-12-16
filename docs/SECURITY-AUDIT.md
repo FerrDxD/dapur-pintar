@@ -5,7 +5,7 @@ Dijalankan dengan profil **`quick`** (partial pass): 1 hunter wave, 1 final cove
 1 verifikator independen per kandidat, plus verifikasi record final. Artefak lengkap:
 
 - `C:\Users\Hype GLK\security-audit-skill\dapur-pintar\run-1\` (`findings.json`, `coverage-ledger.json`, `REPORT.md`, dll.)
-- `threat-model/2026-12-16-quick\` (bukti & model threat modeling)
+- `docs/threat-model/2026-12-16-quick\` (bukti & model threat modeling)
 
 **Ringkasan:** 1 temuan confirmed (prioritas tertinggi), 1 lead yang perlu validasi,
 1 kandidat ditolak, 5 unit covered, 2 unit deferred. Tidak ada temuan critical.
@@ -144,7 +144,7 @@ dicatat sebagai hardening (tambahkan invalidate bila fitur join/leave dibuat).
 
 ## 6. Ringkasan threat model
 
-`threat-model/2026-12-16-quick/` — mode **quick**, `status: partial`, revisi `r2`
+`docs/threat-model/2026-12-16-quick/` — mode **quick**, `status: partial`, revisi `r2`
 (dari `selection.json` `r1`). Arsitektur utama `quick/multi-tenant-saas`, sekunder
 `quick/web` dan `quick/api`. Lensa STRIDE dipakai sebagai coverage lens dengan
 `method_ref: null`, bukan method yang dijalankan terpisah.
@@ -168,3 +168,4 @@ dibaca sesuai aturan, tidak ada uji runtime, RLS tidak terlihat, dll.).
 
 Analisis quick **tidak** melakukan deep stage, challenge, method terpisah, penilaian
 risiko, eksekusi verifikasi, atau klaim assurance/production-ready.
+
