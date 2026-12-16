@@ -258,21 +258,38 @@ async function seedImportedRecipes(
       .select({ id: recipes.id })
       .from(recipes)
       .where(eq(recipes.title, recipe.judul));
+
+    let recipeId: string;
     if (existing) {
-      continue;
-    }
-    const [inserted] = await tx
-      .insert(recipes)
-      .values({
-        title: recipe.judul,
-        category: recipe.kategori,
-        prepTimeMins: recipe.prepTimeMins,
-        difficulty: "MEDIUM",
-        steps: recipe.langkah,
-      })
-      .returning({ id: recipes.id });
-    if (!inserted) {
-      throw new Error(`Gagal menyimpan resep impor ${recipe.judul}`);
+      // Refresh curated content: a corrected takaran or step must reach an
+      // already-seeded database instead of being silently skipped.
+      await tx
+        .update(recipes)
+        .set({
+          category: recipe.kategori,
+          prepTimeMins: recipe.prepTimeMins,
+          steps: recipe.langkah,
+        })
+        .where(eq(recipes.id, existing.id));
+      await tx
+        .delete(recipeIngredients)
+        .where(eq(recipeIngredients.recipeId, existing.id));
+      recipeId = existing.id;
+    } else {
+      const [inserted] = await tx
+        .insert(recipes)
+        .values({
+          title: recipe.judul,
+          category: recipe.kategori,
+          prepTimeMins: recipe.prepTimeMins,
+          difficulty: "MEDIUM",
+          steps: recipe.langkah,
+        })
+        .returning({ id: recipes.id });
+      if (!inserted) {
+        throw new Error(`Gagal menyimpan resep impor ${recipe.judul}`);
+      }
+      recipeId = inserted.id;
     }
     for (const ingredient of recipe.ingredients) {
       const ingredientId = idByNameByName.get(ingredient.name);
@@ -280,7 +297,7 @@ async function seedImportedRecipes(
         throw new Error(`Bahan impor ${ingredient.name} tidak ditemukan di master`);
       }
       await tx.insert(recipeIngredients).values({
-        recipeId: inserted.id,
+        recipeId: recipeId,
         ingredientId,
         requiredQty: Number(ingredient.quantity).toFixed(2),
         unit: ingredient.unit,
