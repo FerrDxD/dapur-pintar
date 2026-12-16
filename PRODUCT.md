@@ -52,7 +52,7 @@ Constraints:
 
 ## Brand Commitments
 
-Name: DapurPintar. UI voice: Indonesian, friendly and natural (ramah & natural). Aesthetic: Clean Organic Modern (segar, higienis, cepat dipindai). Palette: Emerald 600/700 for primary actions and cook-ready state; Slate 50 canvas, Slate 900 primary text, Slate 500 secondary text; Amber 600 for low-stock warning; Rose 600 for expiry ≤3 days and out-of-stock. Font: Inter. Accessibility standard: WCAG AA.
+Name: DapurPintar. UI voice: Indonesian, friendly and natural (ramah & natural). Aesthetic: **Label & Tag** — a kitchen label-and-tag ledger: kraft paper ground, ink text and hairline rules, rubber-stamp state marks, mono tabular figures for quantities (see `DESIGN.md` and `apps/web/src/styles.css` for tokens). Palette: paper #f4efe3, card #fffefa, ink #211d17/#5c544a/#736956; one brand emerald #047857 for actions and cook-ready state; amber #a04e08 for low-stock warning; rose #be123c for expiry ≤3 days and out-of-stock. Font: Inter (400/600/700), numerals in a mono stack with tabular figures. Accessibility standard: WCAG AA. This section replaced the earlier "Clean Organic Modern" slate/white system on 2026-12-16; the superseded description stays in `docs/DESIGN.md` for history.
 
 ## Evidence on Hand
 
